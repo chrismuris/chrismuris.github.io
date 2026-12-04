@@ -148,14 +148,14 @@ df <- pubs |>
   arrange(desc(year))
 
 # Helper function to generate buttons
-generate_buttons <- function(row) {
+generate_buttons <- function(row, include_slides = TRUE) {
   doi_link <- if (!is.na(row$doi) && row$doi != "") paste0("https://doi.org/", row$doi) else NA
   url_link <- if (!is.na(row$url) && row$url != "") row$url else NA
   
   p_btn <- if (!is.na(doi_link)) make_btn("Paper", doi_link, "bi-file-earmark-text", "btn-outline-primary") else if (!is.na(url_link)) make_btn("Paper", url_link, "bi-file-earmark-text", "btn-outline-primary") else NULL
   pre_btn <- if (!is.na(doi_link) && !is.na(url_link) && url_link != doi_link) make_btn("Preprint", url_link, "bi-file-earmark-pdf", "btn-outline-secondary") else NULL
   c_btns <- if (length(row$code[[1]]) > 0) lapply(row$code[[1]], function(c) make_btn(c$name, c$url, "bi-github", "btn-outline-dark")) else NULL
-  s_btn <- if (!is.na(row$slides)) make_btn("Slides", row$slides, "bi-easel", "btn-outline-secondary") else NULL
+  s_btn <- if (include_slides && !is.na(row$slides)) make_btn("Slides", row$slides, "bi-easel", "btn-outline-secondary") else NULL
   ci_btn <- tags$button(class = "btn pub-btn btn-outline-info", onclick = paste0("copyToClipboard(`", row$bibtex, "`)"), tags$i(class = "bi bi-quote me-1"), "Cite")
   
   list(p_btn, pre_btn, c_btns, s_btn, ci_btn)
@@ -235,6 +235,12 @@ render_pubs_table <- function(data, searchable = TRUE, inline_buttons = FALSE) {
                 citation_div
              }
           } else {
+             if (!is.na(row$slides)) {
+                return(tags$div(citation_div, tags$div(
+                  class = "ms-4 mb-2",
+                  make_btn("Slides", row$slides, "bi-easel", "btn-outline-secondary", "event.stopPropagation();")
+                )))
+             }
              citation_div
           }
         }
@@ -243,7 +249,7 @@ render_pubs_table <- function(data, searchable = TRUE, inline_buttons = FALSE) {
     details = function(index) {
       row <- data[index, ]
       
-      btns <- generate_buttons(row)
+      btns <- generate_buttons(row, include_slides = FALSE)
       details_btns <- if (!inline_buttons) tags$div(class = "d-flex gap-2 mb-3 flex-wrap", btns) else NULL
 
       if (nchar(row$abstract) > 0 || !is.null(details_btns)) {
