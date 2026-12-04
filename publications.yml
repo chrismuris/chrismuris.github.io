@@ -6,7 +6,8 @@
   issue: "4"
   pages: "360-376"
   doi: "10.1002/jae.70040"
-  url: "https://doi.org/10.48550/arXiv.2211.01557"
+  url: "https://doi.org/10.1002/jae.70040"
+  preprint: "https://doi.org/10.48550/arXiv.2211.01557"
   code:
     - name: "Code (Sim)"
       url: "https://github.com/chrismuris/CITE-simulation"
@@ -37,6 +38,7 @@
   pages: "899-945"
   doi: "10.3982/QE2052"
   url: "https://doi.org/10.3982/QE2052"
+  preprint: "https://doi.org/10.48550/arXiv.2107.03253"
   code: "https://doi.org/10.5281/zenodo.10562596"
   type: "journal_article"
   categories: ["Panel Data", "Discrete Choice"]
@@ -51,6 +53,7 @@
   pages: "684-695"
   doi: "10.1080/07350015.2024.2421991"
   url: "https://doi.org/10.1080/07350015.2024.2421991"
+  preprint: "https://doi.org/10.48550/arXiv.2203.03051"
   type: "journal_article"
   categories: ["Panel Data", "IV Estimation", "Factors"]
   abstract: "We propose a new class of estimators for factor-augmented panel data models that are linear combinations of instrumental variable estimators. The method addresses the challenge of selecting proxies for unobserved factors when multiple measurements are available. We provide large sample results and demonstrate the existence of an optimal weighting scheme that yields efficiency gains. The approach is illustrated using data on test scores from U.S. school districts."
@@ -63,6 +66,7 @@
   pages: "105639"
   doi: "10.1016/j.jeconom.2023.105639"
   url: "https://doi.org/10.1016/j.jeconom.2023.105639"
+  preprint: "https://doi.org/10.48550/arXiv.2212.09193"
   type: "journal_article"
   categories: ["Panel Data", "Identification", "Nonlinear Models"]
   abstract: "We develop a general framework for the identification of counterfactual parameters in a class of nonlinear semiparametric panel models with fixed effects and time effects. Our method applies to models for discrete outcomes or continuous outcomes, with discrete or continuous regressors. We show that the survival distribution of counterfactual outcomes is identified (point or partial) in this class of models. This parameter is a building block for most partial and marginal effects of interest in applied practice."
@@ -76,7 +80,8 @@
   pages: "1104-1114"
   doi: "10.1162/rest_a_01336"
   url: "https://doi.org/10.1162/rest_a_01336"
-  code: "https://doi.org/10.7910/DVN/P4Y12W"
+  preprint: "https://doi.org/10.48550/arXiv.2008.05517"
+  code: "https://doi.org/10.7910/DVN/KLAVNE"
   type: "journal_article"
   categories: ["Panel Data", "Discrete Choice"]
   abstract: "We study a fixed-T panel data logit model for ordered outcomes that accommodates fixed effects and state dependence. We provide identification results for the autoregressive parameter, regression coefficients, and the threshold parameters in this model using only four observations. We propose a composite conditional maximum likelihood estimator that is consistent and asymptotically normal. We apply our estimator to analyze the determinants of self-reported health in European countries."
@@ -89,7 +94,8 @@
   issue: "3"
   pages: "1055-1069"
   doi: "10.1111/caje.70019"
-  url: "https://doi.org/10.2139/ssrn.4352364"
+  url: "https://doi.org/10.1111/caje.70019"
+  preprint: "https://doi.org/10.2139/ssrn.4352364"
   type: "journal_article"
   categories: ["International Trade", "Uncertainty"]
   abstract: "This paper presents a dynamic model of inventory and trade to examine how importers manage demand uncertainty when importing involves an order lead time. We demonstrate that when import costs are low, the optimal strategy for an importer is to maintain a safety inventory of imported goods, exceeding expected sales, to handle demand surges. However, as import costs increase, firms shift their hedging strategy from relying on safety inventory to employing dual sourcing. This involves covering demand surges with readily available but more expensive domestic supplies, while continuing to use imports for base-level demand. Our results indicate that this endogenous adjustment of the hedging strategy leads to a greater reduction in the volume of inventory and imports than the expected sales as import costs rise, an effect that is further amplified by an increase in demand uncertainty."
@@ -102,7 +108,8 @@
   issue: "2"
   pages: "576-597"
   doi: "10.1016/j.jeconom.2021.11.006"
-  url: "https://doi.org/10.48550/arXiv.2008.05507"
+  url: "https://doi.org/10.1016/j.jeconom.2021.11.006"
+  preprint: "https://doi.org/10.48550/arXiv.2008.05507"
   type: "journal_article"
   categories: ["Panel Data", "Identification"]
   abstract: "We establish identification results for short-panel models in which the outcome is an unknown, weakly monotone, time-varying transformation of a latent index. The results identify the transformations, regression coefficients, and features of the fixed-effects distribution. In a collective household model, we use these results to study resource shares and their unobserved heterogeneity in Bangladeshi households."
@@ -143,7 +150,7 @@
   pages: "518-530"
   doi: "10.1162/rest_a_00836"
   url: "https://doi.org/10.1162/rest_a_00836"
-  code: "https://doi.org/10.7910/DVN/29047"
+  code: "https://doi.org/10.7910/DVN/ZKQPK7"
   type: "journal_article"
   categories: ["GMM", "Missing Data"]
   abstract: "In the standard missing data model, data are either complete or completely missing. However, applied researchers often encounter situations with an arbitrary number of strata of incompleteness. Examples include unbalanced panels and instrumental variables settings where some observations lack certain instruments. I propose a model for these scenarios where observations may be incomplete, with an arbitrary number of incompleteness strata. I derive a set of moment conditions that generalizes those found in Graham's (2011) standard missing data setup, establish the associated efficiency bound, and introduce efficient estimators."

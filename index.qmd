@@ -145,6 +145,7 @@ df <- pubs |>
       abstract = ifelse(is.null(x$abstract), "", x$abstract),
       doi = ifelse(is.null(x$doi), NA, x$doi),
       url = ifelse(is.null(x$url), NA, x$url),
+      preprint = ifelse(is.null(x$preprint), NA, x$preprint),
       code = list(code_val),
       slides = ifelse(is.null(x$slides), NA, x$slides),
       bibtex = bib_str,
@@ -159,9 +160,10 @@ df <- pubs |>
 generate_buttons <- function(row) {
   doi_link <- if (!is.na(row$doi) && row$doi != "") paste0("https://doi.org/", row$doi) else NA
   url_link <- if (!is.na(row$url) && row$url != "") row$url else NA
+  preprint_link <- if (!is.na(row$preprint) && row$preprint != "") row$preprint else url_link
   
   p_btn <- if (!is.na(doi_link)) make_btn("Paper", doi_link, "bi-file-earmark-text", "btn-outline-primary") else if (!is.na(url_link)) make_btn("Paper", url_link, "bi-file-earmark-text", "btn-outline-primary") else NULL
-  pre_btn <- if (!is.na(doi_link) && !is.na(url_link) && url_link != doi_link) make_btn("Preprint", url_link, "bi-file-earmark-pdf", "btn-outline-secondary") else NULL
+  pre_btn <- if (!is.na(doi_link) && !is.na(preprint_link) && preprint_link != doi_link) make_btn("Preprint", preprint_link, "bi-file-earmark-pdf", "btn-outline-secondary") else NULL
   c_btns <- if (length(row$code[[1]]) > 0) lapply(row$code[[1]], function(c) make_btn(c$name, c$url, "bi-github", "btn-outline-dark")) else NULL
   ci_btn <- tags$button(class = "btn pub-btn btn-outline-info", onclick = paste0("copyToClipboard(`", row$bibtex, "`)"), tags$i(class = "bi bi-quote me-1"), "Cite")
   
@@ -181,6 +183,7 @@ render_pubs_table <- function(data, searchable = TRUE, inline_buttons = FALSE) {
       abstract = colDef(show = FALSE, searchable = TRUE),
       doi = colDef(show = FALSE),
       url = colDef(show = FALSE),
+      preprint = colDef(show = FALSE),
       code = colDef(show = FALSE),
       slides = colDef(show = FALSE),
       bibtex = colDef(show = FALSE),
