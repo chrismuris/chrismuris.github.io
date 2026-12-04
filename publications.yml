@@ -1,8 +1,11 @@
-- title: "Estimating interaction effects in short panels"
-  author: "Chris Muris, Konstantin Wacker"
+- title: "Estimating Interaction Effects With Panel Data"
+  author: "Chris Muris, Konstantin M. Wacker"
   year: 2026
   journal: "Journal of Applied Econometrics"
-  doi: ""
+  volume: "41"
+  issue: "4"
+  pages: "360-376"
+  doi: "10.1002/jae.70040"
   url: "https://arxiv.org/abs/2211.01557"
   code:
     - name: "Code (Sim)"
@@ -13,15 +16,18 @@
   categories: ["Panel Data", "Interaction Effects"]
   abstract: "This paper analyzes how interaction effects can be consistently estimated under economically plausible assumptions in linear panel models with a fixed T-dimension. We advocate for a correlated interaction term estimator (CITE) and show that it is consistent under conditions that are not sufficient for consistency of the interaction term estimator that is most common in applied econometric work. Our paper discusses the empirical content of these conditions, shows that standard inference procedures can be applied to CITE, and analyzes consistency, relative efficiency, inference, and their finite sample properties in a simulation study."
 
-- title: "Time-varying linear transformation models with fixed effects and endogeneity for short panels"
-  author: "Chris Muris, Irene Botosaru, Senay Sokullu"
+- title: "Partial Effects in Time-Varying Linear Transformation Panel Models with Endogeneity"
+  author: "Irene Botosaru, Chris Muris, Senay Sokullu"
   year: 2026
-  journal: "Journal of Business Economics and Statistics"
+  journal: "Journal of Business & Economic Statistics"
+  volume: "44"
+  issue: "3"
+  pages: "886-896"
   doi: "10.1080/07350015.2025.2566352"
   url: "https://doi.org/10.1080/07350015.2025.2566352"
   type: "journal_article"
   categories: ["Panel Data", "Transformation Models"]
-  abstract: "This paper considers a class of fixed-T nonlinear panel models with time-varying link function, fixed effects, and endogenous regressors. We establish sufficient conditions for the identification of the regression coefficients, the time-varying link function, the distribution of counterfactual outcomes, and certain (time-varying) average partial effects. We propose estimators for these objects and study their asymptotic properties. We show the relevance of our model by estimating the effect of teaching practices on student attainment as measured by test scores on standardized tests in mathematics and science."
+  abstract: "We develop a root-n consistent, asymptotically normal estimator of an average partial effect in nonlinear panel models with time-varying transformations, fixed effects, and endogenous regressors. We use a conditional moment restriction and nonparametric instrumental variables to recover the transformation functions. In an application to TIMSS data, traditional instruction is associated with higher achievement in mathematics and science."
 
 - title: "Dynamic ordered panel logit models"
   author: "Chris Muris, Bo Honoré, Martin Weidner"
@@ -37,9 +43,9 @@
   abstract: "We study a dynamic ordered logit model for panel data with fixed effects. We propose a set of valid moment conditions that rely on the model structure but are independent of the fixed effects. These moment conditions can be computed with four or more periods of data. We establish sufficient conditions for identification of the regression coefficients, autoregressive parameters, and threshold parameters. We propose a GMM estimator and demonstrate its performance via Monte Carlo simulations and an empirical application to self-reported health."
 
 - title: "Combining instrumental variable estimators for a panel data model with factors"
-  author: "Chris Muris, Matthew Harding, Carlos Lamarche"
+  author: "Matthew Harding, Carlos Lamarche, Chris Muris"
   year: 2025
-  journal: "Journal of Business Economics and Statistics"
+  journal: "Journal of Business & Economic Statistics"
   volume: "43"
   issue: "3"
   pages: "684-695"
@@ -62,7 +68,7 @@
   abstract: "We develop a general framework for the identification of counterfactual parameters in a class of nonlinear semiparametric panel models with fixed effects and time effects. Our method applies to models for discrete outcomes or continuous outcomes, with discrete or continuous regressors. We show that the survival distribution of counterfactual outcomes is identified (point or partial) in this class of models. This parameter is a building block for most partial and marginal effects of interest in applied practice."
 
 - title: "A dynamic ordered logit model with fixed effects"
-  author: "Chris Muris, Pedro Raposo, Sotirios Vandoros"
+  author: "Chris Muris, Pedro Raposo, Sotiris Vandoros"
   year: 2025
   journal: "Review of Economics and Statistics"
   volume: "107"
@@ -83,28 +89,30 @@
   issue: "3"
   pages: "1055-1069"
   doi: "10.1111/caje.70019"
-  url: "https://doi.org/10.1111/caje.70019"
+  url: "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/168980"
   type: "journal_article"
   categories: ["International Trade", "Uncertainty"]
   abstract: "This paper presents a dynamic model of inventory and trade to examine how importers manage demand uncertainty when importing involves an order lead time. We demonstrate that when import costs are low, the optimal strategy for an importer is to maintain a safety inventory of imported goods, exceeding expected sales, to handle demand surges. However, as import costs increase, firms shift their hedging strategy from relying on safety inventory to employing dual sourcing. This involves covering demand surges with readily available but more expensive domestic supplies, while continuing to use imports for base-level demand. Our results indicate that this endogenous adjustment of the hedging strategy leads to a greater reduction in the volume of inventory and imports than the expected sales as import costs rise, an effect that is further amplified by an increase in demand uncertainty."
 
-- title: "Intertemporal collective household models: Identification in short panels with unobserved heterogeneity in resource shares"
-  author: "Chris Muris, Irene Botosaru, Krishna Pendakur"
+- title: "Identification of time-varying transformation models with fixed effects, with an application to unobserved heterogeneity in resource shares"
+  author: "Irene Botosaru, Chris Muris, Krishna Pendakur"
   year: 2023
   journal: "Journal of Econometrics"
   volume: "232"
   issue: "2"
   pages: "576-597"
   doi: "10.1016/j.jeconom.2021.11.006"
-  url: "https://doi.org/10.1016/j.jeconom.2021.11.006"
+  url: "https://arxiv.org/abs/2008.05507"
   type: "journal_article"
   categories: ["Panel Data", "Identification"]
   abstract: "We provide a new full-commitment intertemporal collective household model (ICHM). We establish sufficient conditions for the identification of the (time-varying) resource share and the distribution of the (time-invariant) unobserved heterogeneity in resource shares using three or more periods of data on household-level aggregate consumption of a single private good. Our identification results accommodate unobserved heterogeneity in resource shares, as well as unobserved heterogeneity and endogeneity in the individual-level demand functions. We propose a GMM estimator for the parameters of interest and study its asymptotic properties. We apply our method to study the resource shares of men and women in Malawi."
 
 - title: "DICE simplified"
-  author: "Chris Muris, Masako Ikefuji, Roger Laeven, Jan Magnus"
+  author: "Masako Ikefuji, Roger J. A. Laeven, Jan R. Magnus, Chris Muris"
   year: 2021
-  journal: "Environmental Modeling & Assessment"
+  journal: "Environmental Modeling and Assessment"
+  volume: "26"
+  issue: "1"
   pages: "1-12"
   doi: "10.1007/s10666-020-09738-2"
   url: "https://doi.org/10.1007/s10666-020-09738-2"
@@ -130,9 +138,9 @@
   author: "Chris Muris"
   year: 2020
   journal: "Review of Economics and Statistics"
-  volume: "99"
+  volume: "102"
   issue: "3"
-  pages: "465-477"
+  pages: "518-530"
   doi: "10.1162/rest_a_00836"
   url: "https://doi.org/10.1162/rest_a_00836"
   code: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/29047"
@@ -229,23 +237,24 @@
   abstract: "In searching for an appropriate utility function in the expected utility framework, we formulate four properties that we want the utility function to satisfy. We identify Pareto utility as a function satisfying all four desired properties. Pareto utility is a flexible yet simple and parsimonious two-parameter family. It exhibits decreasing absolute risk aversion and increasing but bounded relative risk aversion. It is applicable irrespective of the probability distribution relevant to the prospect to be evaluated. Pareto utility is therefore particularly suited for catastrophic risk analysis. A new and related class of generalized exponential (gexpo) utility functions is also studied."
 
 - title: "Statistical climate-change scenarios"
-  author: "Chris Muris, Jan Magnus, Bertrand Melenberg, Martin Wild"
+  author: "Jan R. Magnus, Bertrand Melenberg, Chris Muris, Martin Wild"
   year: 2013
   journal: "Journal of Environmental Statistics"
   volume: "5"
   issue: "4"
   pages: "1-18"
-  url: "http://www.jenvstat.org/v05/i04"
+  url: "https://www.janmagnus.nl/papers/JRM104a.pdf"
   type: "journal_article"
   categories: ["Climate Change", "Statistics"]
   abstract: "This paper reports on climate projections generated by a simple model of climate change. The model captures the effects of variations in surface solar radiation, using information over the period 1959–2002 from observational records (GEBA), as well as increases in greenhouse gases on surface temperature. The model performs well with respect to observational data and is simple enough to admit a rigorous statistical analysis. This allows us to quantify the uncertainty associated with estimated parameter values using observational data only. The methodology directly yields estimates with corresponding confidence intervals, which can be translated into confidence intervals for climate projections. Specifically, we construct probabilistic climate projections using standard scenarios for carbon dioxide and sulphur dioxide emissions."
 
 - title: "Global warming and local dimming: the statistical evidence"
-  author: "Chris Muris, Jan Magnus, Bertrand Melenberg"
+  author: "Jan R. Magnus, Bertrand Melenberg, Chris Muris"
   year: 2011
   journal: "Journal of the American Statistical Association"
   volume: "106"
-  pages: "467-468"
+  issue: "494"
+  pages: "452-464"
   doi: "10.1198/jasa.2011.ap09508"
   url: "https://doi.org/10.1198/jasa.2011.ap09508"
   type: "journal_article"
@@ -264,6 +273,23 @@
   categories: ["Panel Data", "Econometrics"]
   abstract: "Many regression models have two dimensions, such as time and households in panel data. In estimating such models, we need to specify the structure of the error variance matrix Ω. If the dimensions are large, direct computation of the determinant and inverse of Ω is not practical. In this note, we define structures of Ω that allow the computation of its determinant and inverse using only smaller component matrices, while allowing for heteroskedasticity, household-specific autocorrelation, and time-specific spatial correlation."
 
+- title: "An Adversarial Approach for Models with a Linear-in-Measures Representation: Identification, Computation, and Inference"
+  author: "Irene Botosaru, Isaac Loh, Chris Muris"
+  year: 2026
+  url: "https://arxiv.org/abs/2609.32076"
+  slides: "slides/adversarial-identification-mit-harvard-2026.pdf"
+  type: "working_paper"
+  categories: ["Identification", "Adversarial Estimation"]
+  abstract: "We study identification and inference in econometric models whose restrictions and observables are linear in the distribution of latent variables. The zeros of an adversarial discrepancy characterize the identified set. With finite outcome support, linear programs compute or bound the discrepancy, and a penalized bootstrap gives confidence sets with uniform coverage at each parameter value. We apply the framework to binary choice panels and an entry game with multiple equilibria."
+
+- title: "Do countries really need to build absorptive capacity to benefit from FDI? Estimating policy-relevant interaction terms with panel data"
+  author: "Chris Muris, Konstantin M. Wacker"
+  year: 2026
+  url: "https://doi.org/10.34894/XKCMI6"
+  type: "working_paper"
+  categories: ["Panel Data", "Interaction Effects", "Foreign Direct Investment"]
+  abstract: "We use panel data to distinguish how changes in absorptive capacity and persistent country characteristics affect the relationship between foreign direct investment and growth. Persistent differences account for most of the heterogeneity. Among the four measures of absorptive capacity we examine, trade openness shows the most consistent evidence of strengthening the relationship."
+
 - title: "Identifying long-run neighborhood effects via race-based neighborhood sorting"
   author: "Chris Muris, Dionissi Aliprantis, Daniel Hartley"
   year: 2025
@@ -271,14 +297,6 @@
   type: "working_paper"
   categories: ["Neighborhood Effects", "Sorting"]
   abstract: "Children's adult outcomes are influenced by both their parents' socioeconomic status (SES) and the SES of the neighborhood where they grew up. We explicitly distinguish between these factors to identify long-run neighborhood effects. We estimate an ordered probit model of neighborhood choice and use it to infer how population shares of parental SES in each neighborhood vary along both observed and unobserved dimensions. We then regress the average observed outcomes in neighborhoods on these population shares to identify potential outcomes. Using race-based neighborhood sorting as an instrument, we estimate that about half of recent racial inequality in intergenerational mobility is explained by residential segregation."
-
-- title: "An adversarial approach to identification"
-  author: "Chris Muris, Irene Botosaru, Isaac Loh"
-  year: 2024
-  url: "https://arxiv.org/abs/2411.04239"
-  type: "working_paper"
-  categories: ["Identification", "Adversarial Estimation"]
-  abstract: "We introduce a new framework for characterizing identified sets of structural and counterfactual parameters in econometric models. By reformulating the identification problem as a set membership question, we leverage the separating hyperplane theorem in the space of observed probability measures to characterize the identified set through the zeros of a discrepancy function with an adversarial game interpretation. The set can be a singleton, resulting in point identification. A feature of many econometric models, with or without distributional assumptions on the error terms, is that the probability measure of observed variables can be expressed as a linear transformation of the probability measure of latent variables. This structure provides a unifying framework and facilitates computation and inference via linear programming. We demonstrate the versatility of our approach by applying it to nonlinear panel models with fixed effects, with parametric and nonparametric error distributions, and across various exogeneity restrictions, including strict and sequential."
 
 - title: "Triadic network formation"
   author: "Chris Muris, Cavit Pakel"
@@ -295,3 +313,11 @@
   type: "working_paper"
   categories: ["Networks", "Ordered Outcome"]
   abstract: "We consider ordered logit models for directed network data that allow for flexible sender and receiver fixed effects that can vary arbitrarily across outcome categories. This structure poses a significant incidental parameter problem, particularly challenging under network sparsity or when some outcome categories are rare. We develop the first estimation method for this setting by extending tetrad-differencing conditional maximum likelihood (CML) techniques from binary choice network models. This approach yields conditional probabilities free of the fixed effects, enabling consistent estimation even under sparsity. Applying the CML principle to ordered data yields multiple likelihood contributions corresponding to different outcome thresholds. We propose and analyze two distinct estimators based on aggregating these contributions: an Equally-Weighted Tetrad Logit Estimator (ETLE) and a Pooled Tetrad Logit Estimator (PTLE). We prove PTLE is consistent under weaker identification conditions, requiring only sufficient information when pooling across categories, rather than sufficient information in each category. Monte Carlo simulations confirm the theoretical preference for PTLE, and an empirical application to friendship networks among Dutch university students demonstrates the method's value. Our approach reveals significant positive homophily effects for gender, smoking behavior, and academic program similarities, while standard methods without fixed effects produce counterintuitive results."
+
+- title: "An Adversarial Approach to Identification"
+  author: "Irene Botosaru, Isaac Loh, Chris Muris"
+  year: 2024
+  url: "https://arxiv.org/abs/2411.04239"
+  type: "working_paper"
+  categories: ["Identification", "Adversarial Estimation"]
+  abstract: "We introduce a new framework for characterizing identified sets of structural and counterfactual parameters in econometric models. By reformulating the identification problem as a set membership question, we leverage the separating hyperplane theorem in the space of observed probability measures to characterize the identified set through the zeros of a discrepancy function with an adversarial game interpretation. The set can be a singleton, resulting in point identification. A feature of many econometric models, with or without distributional assumptions on the error terms, is that the probability measure of observed variables can be expressed as a linear transformation of the probability measure of latent variables. This structure provides a unifying framework and facilitates computation and inference via linear programming. We demonstrate the versatility of our approach by applying it to nonlinear panel models with fixed effects, with parametric and nonparametric error distributions, and across various exogeneity restrictions, including strict and sequential."
