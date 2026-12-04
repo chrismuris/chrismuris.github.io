@@ -6,7 +6,7 @@
   issue: "4"
   pages: "360-376"
   doi: "10.1002/jae.70040"
-  url: "https://arxiv.org/abs/2211.01557"
+  url: "https://doi.org/10.48550/arXiv.2211.01557"
   code:
     - name: "Code (Sim)"
       url: "https://github.com/chrismuris/CITE-simulation"
@@ -76,7 +76,7 @@
   pages: "1104-1114"
   doi: "10.1162/rest_a_01336"
   url: "https://doi.org/10.1162/rest_a_01336"
-  code: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/P4Y12W"
+  code: "https://doi.org/10.7910/DVN/P4Y12W"
   type: "journal_article"
   categories: ["Panel Data", "Discrete Choice"]
   abstract: "We study a fixed-T panel data logit model for ordered outcomes that accommodates fixed effects and state dependence. We provide identification results for the autoregressive parameter, regression coefficients, and the threshold parameters in this model using only four observations. We propose a composite conditional maximum likelihood estimator that is consistent and asymptotically normal. We apply our estimator to analyze the determinants of self-reported health in European countries."
@@ -89,7 +89,7 @@
   issue: "3"
   pages: "1055-1069"
   doi: "10.1111/caje.70019"
-  url: "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/168980"
+  url: "https://doi.org/10.2139/ssrn.4352364"
   type: "journal_article"
   categories: ["International Trade", "Uncertainty"]
   abstract: "This paper presents a dynamic model of inventory and trade to examine how importers manage demand uncertainty when importing involves an order lead time. We demonstrate that when import costs are low, the optimal strategy for an importer is to maintain a safety inventory of imported goods, exceeding expected sales, to handle demand surges. However, as import costs increase, firms shift their hedging strategy from relying on safety inventory to employing dual sourcing. This involves covering demand surges with readily available but more expensive domestic supplies, while continuing to use imports for base-level demand. Our results indicate that this endogenous adjustment of the hedging strategy leads to a greater reduction in the volume of inventory and imports than the expected sales as import costs rise, an effect that is further amplified by an increase in demand uncertainty."
@@ -102,10 +102,10 @@
   issue: "2"
   pages: "576-597"
   doi: "10.1016/j.jeconom.2021.11.006"
-  url: "https://arxiv.org/abs/2008.05507"
+  url: "https://doi.org/10.48550/arXiv.2008.05507"
   type: "journal_article"
   categories: ["Panel Data", "Identification"]
-  abstract: "We provide a new full-commitment intertemporal collective household model (ICHM). We establish sufficient conditions for the identification of the (time-varying) resource share and the distribution of the (time-invariant) unobserved heterogeneity in resource shares using three or more periods of data on household-level aggregate consumption of a single private good. Our identification results accommodate unobserved heterogeneity in resource shares, as well as unobserved heterogeneity and endogeneity in the individual-level demand functions. We propose a GMM estimator for the parameters of interest and study its asymptotic properties. We apply our method to study the resource shares of men and women in Malawi."
+  abstract: "We establish identification results for short-panel models in which the outcome is an unknown, weakly monotone, time-varying transformation of a latent index. The results identify the transformations, regression coefficients, and features of the fixed-effects distribution. In a collective household model, we use these results to study resource shares and their unobserved heterogeneity in Bangladeshi households."
 
 - title: "DICE simplified"
   author: "Masako Ikefuji, Roger J. A. Laeven, Jan R. Magnus, Chris Muris"
@@ -143,7 +143,7 @@
   pages: "518-530"
   doi: "10.1162/rest_a_00836"
   url: "https://doi.org/10.1162/rest_a_00836"
-  code: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/29047"
+  code: "https://doi.org/10.7910/DVN/29047"
   type: "journal_article"
   categories: ["GMM", "Missing Data"]
   abstract: "In the standard missing data model, data are either complete or completely missing. However, applied researchers often encounter situations with an arbitrary number of strata of incompleteness. Examples include unbalanced panels and instrumental variables settings where some observations lack certain instruments. I propose a model for these scenarios where observations may be incomplete, with an arbitrary number of incompleteness strata. I derive a set of moment conditions that generalizes those found in Graham's (2011) standard missing data setup, establish the associated efficiency bound, and introduce efficient estimators."
@@ -170,7 +170,7 @@
   pages: "465-477"
   doi: "10.1162/REST_a_00617"
   url: "https://doi.org/10.1162/REST_a_00617"
-  code: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/IUJ3VZ"
+  code: "https://doi.org/10.7910/DVN/IUJ3VZ"
   type: "journal_article"
   categories: ["Panel Data", "Discrete Choice"]
   abstract: "This paper introduces a new estimator for the fixed-effects ordered logit model. The proposed method has two advantages over existing estimators. First, it estimates the differences in the cut points along with the regression coefficient, leading to provide bounds on partial effects. Second, the proposed estimator for the regression coefficient is more efficient. The author uses the fact that the ordered logit model with J outcomes and T observations can be converted to a binary choice logit model in (J - 1)T ways. As an empirical illustration, the paper examines the income-health gradient for children using the Medical Expenditure Panel Survey."
@@ -276,7 +276,8 @@
 - title: "An Adversarial Approach for Models with a Linear-in-Measures Representation: Identification, Computation, and Inference"
   author: "Irene Botosaru, Isaac Loh, Chris Muris"
   year: 2026
-  url: "https://arxiv.org/abs/2609.32076"
+  doi: "10.48550/arXiv.2609.32076"
+  url: "https://doi.org/10.48550/arXiv.2609.32076"
   slides: "slides/adversarial-identification-mit-harvard-2026.pdf"
   type: "working_paper"
   categories: ["Identification", "Adversarial Estimation"]
@@ -285,6 +286,7 @@
 - title: "Do countries really need to build absorptive capacity to benefit from FDI? Estimating policy-relevant interaction terms with panel data"
   author: "Chris Muris, Konstantin M. Wacker"
   year: 2026
+  doi: "10.34894/XKCMI6"
   url: "https://doi.org/10.34894/XKCMI6"
   type: "working_paper"
   categories: ["Panel Data", "Interaction Effects", "Foreign Direct Investment"]
@@ -301,7 +303,8 @@
 - title: "Triadic network formation"
   author: "Chris Muris, Cavit Pakel"
   year: 2025
-  url: "https://arxiv.org/abs/2509.26420"
+  doi: "10.48550/arXiv.2509.26420"
+  url: "https://doi.org/10.48550/arXiv.2509.26420"
   type: "working_paper"
   categories: ["Networks"]
   abstract: "We study estimation and inference for triadic link formation with dyad-level fixed effects in a nonlinear binary choice logit framework. Dyad-level effects provide a richer and more realistic representation of heterogeneity across pairs of dimensions (e.g. importer-exporter, importer-product, exporter-product), yet their sheer number creates a severe incidental parameter problem. We propose a novel ``hexad logit'' estimator and establish its consistency and asymptotic normality. Identification is achieved through a conditional likelihood approach that eliminates the fixed effects by conditioning on sufficient statistics, in the form of hexads -- wirings that involve two nodes from each part of the network. Our central finding is that dyad-level heterogeneity fundamentally changes how information accumulates. Unlike under node-level heterogeneity, where informative wirings automatically grow with link formation, under dyad-level heterogeneity the network may generate infinitely many links yet asymptotically zero informative wirings. We derive explicit sparsity thresholds that determine when consistency holds and when asymptotic normality is attainable. These results have important practical implications, as they reveal that there is a limit to how granular or disaggregate a dataset one can employ under dyad-level heterogeneity."
@@ -309,7 +312,8 @@
 - title: "Dyadic data with ordered outcome variables"
   author: "Chris Muris, Cavit Pakel, Qichen Zhang"
   year: 2025
-  url: "https://arxiv.org/abs/2507.16689"
+  doi: "10.48550/arXiv.2507.16689"
+  url: "https://doi.org/10.48550/arXiv.2507.16689"
   type: "working_paper"
   categories: ["Networks", "Ordered Outcome"]
   abstract: "We consider ordered logit models for directed network data that allow for flexible sender and receiver fixed effects that can vary arbitrarily across outcome categories. This structure poses a significant incidental parameter problem, particularly challenging under network sparsity or when some outcome categories are rare. We develop the first estimation method for this setting by extending tetrad-differencing conditional maximum likelihood (CML) techniques from binary choice network models. This approach yields conditional probabilities free of the fixed effects, enabling consistent estimation even under sparsity. Applying the CML principle to ordered data yields multiple likelihood contributions corresponding to different outcome thresholds. We propose and analyze two distinct estimators based on aggregating these contributions: an Equally-Weighted Tetrad Logit Estimator (ETLE) and a Pooled Tetrad Logit Estimator (PTLE). We prove PTLE is consistent under weaker identification conditions, requiring only sufficient information when pooling across categories, rather than sufficient information in each category. Monte Carlo simulations confirm the theoretical preference for PTLE, and an empirical application to friendship networks among Dutch university students demonstrates the method's value. Our approach reveals significant positive homophily effects for gender, smoking behavior, and academic program similarities, while standard methods without fixed effects produce counterintuitive results."
@@ -317,7 +321,8 @@
 - title: "An Adversarial Approach to Identification"
   author: "Irene Botosaru, Isaac Loh, Chris Muris"
   year: 2024
-  url: "https://arxiv.org/abs/2411.04239"
+  doi: "10.48550/arXiv.2411.04239"
+  url: "https://doi.org/10.48550/arXiv.2411.04239"
   type: "working_paper"
   categories: ["Identification", "Adversarial Estimation"]
   abstract: "We introduce a new framework for characterizing identified sets of structural and counterfactual parameters in econometric models. By reformulating the identification problem as a set membership question, we leverage the separating hyperplane theorem in the space of observed probability measures to characterize the identified set through the zeros of a discrepancy function with an adversarial game interpretation. The set can be a singleton, resulting in point identification. A feature of many econometric models, with or without distributional assumptions on the error terms, is that the probability measure of observed variables can be expressed as a linear transformation of the probability measure of latent variables. This structure provides a unifying framework and facilitates computation and inference via linear programming. We demonstrate the versatility of our approach by applying it to nonlinear panel models with fixed effects, with parametric and nonparametric error distributions, and across various exogeneity restrictions, including strict and sequential."
