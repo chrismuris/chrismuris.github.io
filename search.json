@@ -901,5 +901,12 @@
     "title": "MA/MAEP Career Placement Meeting 2",
     "section": "Workshop (Optional)",
     "text": "Workshop (Optional)\nIf time permits or as take-home exercise:\nIn-person workshop structure\n\nForm small groups of 2–3\nExchange draft federal government cover letters\n\nRead and constructively critique\nBroad comments for group discussion\n\nForm different small groups\n\nExchange draft CVs\nIndividual discussion, then large group discussion\n\nForm third small group\n\nExchange private sector cover letters\nIndividual discussion, then large group discussion\n\n\nTake-home alternative\n\nSwap materials with 2–3 classmates\nProvide written feedback on:\n\nClarity and persuasiveness\nFormatting and consistency\nGrammar and style\nAlignment with job requirements\n\nSchedule a follow-up meeting to discuss feedback"
+  },
+  {
+    "objectID": "econ773/index.html",
+    "href": "econ773/index.html",
+    "title": "ECON 773: Economic Policy Analysis I",
+    "section": "",
+    "text": "Winter 2027, McMaster University\nTextbook: Huber, Causal Analysis: Impact Evaluation and Causal Machine Learning with Applications in R, MIT Press (2023).\nWeek 1: Introduction and experiments\nMon, Jan 4 · Lecture 1 [PDF placeholder] · Read: Huber, ch. 1, ch. 2, and section 3.1\nFri, Jan 8 · Assignment 1. Due: Jan 15\nWeek 2: Regression for experiments\nMon, Jan 11 · Lecture 2 [PDF placeholder]\nFri, Jan 15 · Assignment 2. Due: Jan 29\nWeek 3: Selection on observables\nMon, Jan 18 · Lecture 3 [PDF placeholder]\nFri, Jan 22 · Midterm 1\nWeek 4: Instrumental variables\nMon, Jan 25 · Lecture 4 [PDF placeholder]\nFri, Jan 29 · Assignment 3. Due: Feb 5\nWeek 5: Difference-in-differences and event studies\nMon, Feb 1 · Lecture 5 [PDF placeholder]\nFri, Feb 5 · Assignment 4. Due date will be announced Feb 8\nWeek 6: Regression discontinuity\nMon, Feb 8 · Lecture 6 [PDF placeholder]\nFri, Feb 12 · Midterm 2\nWeek 7\nMon, Feb 15 · Family Day\nFri, Feb 19 · Possible make-up, if needed"
   }
 ]
