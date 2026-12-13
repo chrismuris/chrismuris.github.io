@@ -1,0 +1,55 @@
+---
+title: "ECON 773: Economic Policy Analysis I"
+subtitle: "Winter 2027, McMaster University"
+page-layout: full
+filters:
+  - updated.lua
+format:
+  html:
+    toc: false
+    link-external-newwindow: true
+    link-external-icon: false
+---
+
+Textbook [[pdf](https://direct.mit.edu/books/oa-monograph-pdf/2628575/book_9780262374910.pdf){target="_blank"}]: Huber, [*Causal Analysis: Impact Evaluation and Causal Machine Learning with Applications in R*](https://direct.mit.edu/books/oa-monograph/6207/Causal-AnalysisImpact-Evaluation-and-Causal){target="_blank"}, MIT Press (2023).
+
+<!--
+Posting: copy the lecture PDF (Typst render) to notes/lecture-N.pdf and give its "notes" link the href. Lab Fridays: link "Assignment N" to assignments/AN.zip (assignment plus data).
+-->
+
+```{=html}
+<style>
+#quarto-header, footer.footer { display: none !important; }
+body { padding-top: 0 !important; }
+.sched { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+.sched td { padding: 0.4rem 0.7rem; vertical-align: top; border-bottom: 1px solid #e5e5e5; }
+.sched tr.week td { background: #f4f4f4; font-weight: 600; padding-top: 0.8rem; border-bottom: 1px solid #ccc; }
+.sched td.day { white-space: nowrap; width: 8rem; }
+.sched td.link { white-space: nowrap; width: 20rem; }
+.upd { color: #888; font-size: 0.85em; }
+.nolink, .sched a:not([href]) { color: #999; text-decoration: none; cursor: default; }
+</style>
+<p>Lecture notes will be posted as they are ready. The PDF placeholders below identify each lecture.</p><table class="sched">
+<tr class="week"><td colspan="3">Week 1: Introduction and experiments</td></tr>
+<tr><td class="day">Mon, Jan 4</td><td class="link">Lecture 1 [<a href="notes/lecture-1.pdf">PDF placeholder</a>]</td><td>Read: Huber, ch. 1, ch. 2, and section 3.1</td></tr>
+<tr><td class="day">Fri, Jan 8</td><td class="link">Assignment 1. Due: Jan 15</td><td></td></tr>
+<tr class="week"><td colspan="3">Week 2: Regression for experiments</td></tr>
+<tr><td class="day">Mon, Jan 11</td><td class="link">Lecture 2 [<a href="notes/lecture-2.pdf">PDF placeholder</a>]</td><td></td></tr>
+<tr><td class="day">Fri, Jan 15</td><td class="link">Assignment 2. Due: Jan 29</td><td></td></tr>
+<tr class="week"><td colspan="3">Week 3: Selection on observables</td></tr>
+<tr><td class="day">Mon, Jan 18</td><td class="link">Lecture 3 [<a href="notes/lecture-3.pdf">PDF placeholder</a>]</td><td></td></tr>
+<tr><td class="day">Fri, Jan 22</td><td class="link">Midterm 1</td><td></td></tr>
+<tr class="week"><td colspan="3">Week 4: Instrumental variables</td></tr>
+<tr><td class="day">Mon, Jan 25</td><td class="link">Lecture 4 [<a href="notes/lecture-4.pdf">PDF placeholder</a>]</td><td></td></tr>
+<tr><td class="day">Fri, Jan 29</td><td class="link">Assignment 3. Due: Feb 5</td><td></td></tr>
+<tr class="week"><td colspan="3">Week 5: Difference-in-differences and event studies</td></tr>
+<tr><td class="day">Mon, Feb 1</td><td class="link">Lecture 5 [<a href="notes/lecture-5.pdf">PDF placeholder</a>]</td><td></td></tr>
+<tr><td class="day">Fri, Feb 5</td><td class="link">Assignment 4. Due date will be announced Feb 8</td><td></td></tr>
+<tr class="week"><td colspan="3">Week 6: Regression discontinuity</td></tr>
+<tr><td class="day">Mon, Feb 8</td><td class="link">Lecture 6 [<a href="notes/lecture-6.pdf">PDF placeholder</a>]</td><td></td></tr>
+<tr><td class="day">Fri, Feb 12</td><td class="link">Midterm 2</td><td></td></tr>
+<tr class="week"><td colspan="3">Week 7</td></tr>
+<tr><td class="day">Mon, Feb 15</td><td class="link">Family Day</td><td></td></tr>
+<tr><td class="day">Fri, Feb 19</td><td class="link">Possible make-up, if needed</td><td></td></tr>
+</table>
+```
