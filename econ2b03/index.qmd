@@ -17,7 +17,7 @@ Textbooks (both free online):
 - Çetinkaya-Rundel and Hardin, [*Introduction to Modern Statistics*](https://www.openintro.org/book/ims/){target="_blank"} (IMS)
 
 <!--
-Posting: render the deck in mcmaster-2b03, copy <ID>.html, <ID>_files/ and its figures/ to slides/<Part folder>/, then give its "slides" link the href and add the readings.
+Posting: render the deck in mcmaster-2b03, copy <ID>.html, <ID>_files/ and its figures/ to slides/<Part folder>/, then give its "slides" link the href. Readings live on the slides only.
 -->
 
 ```{=html}
@@ -27,44 +27,45 @@ body { padding-top: 0 !important; }
 .sched { width: 100%; border-collapse: collapse; margin-top: 1rem; }
 .sched td { padding: 0.4rem 0.7rem; vertical-align: top; border-bottom: 1px solid #e5e5e5; }
 .sched tr.week td { background: #f4f4f4; font-weight: 600; padding-top: 0.8rem; border-bottom: 1px solid #ccc; }
+.sched td.code { white-space: nowrap; width: 4rem; }
 .sched td.link { white-space: nowrap; width: 16rem; }
 .upd { color: #888; font-size: 0.85em; }
 .nolink, .sched a:not([href]) { color: #999; text-decoration: none; cursor: default; }
 </style>
 <p>Slides are posted as they are ready. Lecture codes (A01, A02, ...) match the course schedule.</p><table class="sched">
 <tr class="week"><td colspan="3">Part A: Descriptive statistics</td></tr>
-<tr><td class="link">A01 [<a href="slides/A_Descriptive_Statistics/A01.html">slides</a>]<!--updated:slides/A_Descriptive_Statistics/A01.html--></td><td>Introduction to 2B03</td><td>Read: IMS 1; SZ 1.1</td></tr>
-<tr><td class="link">A02 [<a href="slides/A_Descriptive_Statistics/A02.html">slides</a>]<!--updated:slides/A_Descriptive_Statistics/A02.html--></td><td>Data</td><td>Read: IMS 1, 2; SZ 1.1, 1.2</td></tr>
-<tr><td class="link">A03 [<a>slides</a>]</td><td>Categorical data</td><td></td></tr>
-<tr><td class="link">A04 [<a>slides</a>]</td><td>Numerical data (1)</td><td></td></tr>
-<tr><td class="link">A05 [<a>slides</a>]</td><td>Numerical data (2)</td><td></td></tr>
-<tr><td class="link">A06 [<a>slides</a>]</td><td>Numerical data (3)</td><td></td></tr>
-<tr><td class="link">A07 [<a>slides</a>]</td><td>Case study: the gender wage gap</td><td></td></tr>
+<tr><td class="code">A01</td><td>Introduction to 2B03</td><td class="link">[<a href="slides/A_Descriptive_Statistics/A01.html">slides</a>]<!--updated:slides/A_Descriptive_Statistics/A01.html--></td></tr>
+<tr><td class="code">A02</td><td>Data</td><td class="link">[<a href="slides/A_Descriptive_Statistics/A02.html">slides</a>]<!--updated:slides/A_Descriptive_Statistics/A02.html--></td></tr>
+<tr><td class="code">A03</td><td>Categorical data</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">A04</td><td>Numerical data (1)</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">A05</td><td>Numerical data (2)</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">A06</td><td>Numerical data (3)</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">A07</td><td>Case study: the gender wage gap</td><td class="link">[<a>slides</a>]</td></tr>
 <tr class="week"><td colspan="3">Part B: Probability theory</td></tr>
-<tr><td class="link">B01 [<a>slides</a>]</td><td>Introduction to probability theory</td><td></td></tr>
-<tr><td class="link">B02 [<a>slides</a>]</td><td>Conditional probability</td><td></td></tr>
-<tr><td class="link">B03 [<a>slides</a>]</td><td>Discrete random variables</td><td></td></tr>
-<tr><td class="link">B04 [<a>slides</a>]</td><td>The binomial distribution</td><td></td></tr>
-<tr><td class="link">B05 [<a>slides</a>]</td><td>Continuous random variables</td><td></td></tr>
-<tr><td class="link">B06 [<a>slides</a>]</td><td>The normal distribution</td><td></td></tr>
-<tr><td class="link">B07 [<a>slides</a>]</td><td>Normal tail areas</td><td></td></tr>
-<tr><td class="link">B08 [<a>slides</a>]</td><td>Sampling</td><td></td></tr>
-<tr><td class="link">B09 [<a>slides</a>]</td><td>The central limit theorem</td><td></td></tr>
+<tr><td class="code">B01</td><td>Introduction to probability theory</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B02</td><td>Conditional probability</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B03</td><td>Discrete random variables</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B04</td><td>The binomial distribution</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B05</td><td>Continuous random variables</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B06</td><td>The normal distribution</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B07</td><td>Normal tail areas</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B08</td><td>Sampling</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">B09</td><td>The central limit theorem</td><td class="link">[<a>slides</a>]</td></tr>
 <tr class="week"><td colspan="3">Part C: Inferential statistics</td></tr>
-<tr><td class="link">C01 [<a>slides</a>]</td><td>Confidence intervals</td><td></td></tr>
-<tr><td class="link">C02 [<a>slides</a>]</td><td>Confidence intervals: means and proportions</td><td></td></tr>
-<tr><td class="link">C03 [<a>slides</a>]</td><td>Small samples and the t distribution</td><td></td></tr>
-<tr><td class="link">C04 [<a>slides</a>]</td><td>Introduction to hypothesis testing</td><td></td></tr>
-<tr><td class="link">C05 [<a>slides</a>]</td><td>Hypothesis testing: the critical value approach</td><td></td></tr>
-<tr><td class="link">C06 [<a>slides</a>]</td><td>Hypothesis testing: the p-value approach</td><td></td></tr>
-<tr><td class="link">C07 [<a>slides</a>]</td><td>Inference: two-population problems</td><td></td></tr>
-<tr><td class="link">C08 [<a>slides</a>]</td><td>Advanced topics: power by simulation</td><td></td></tr>
+<tr><td class="code">C01</td><td>Confidence intervals</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C02</td><td>Confidence intervals: means and proportions</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C03</td><td>Small samples and the t distribution</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C04</td><td>Introduction to hypothesis testing</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C05</td><td>Hypothesis testing: the critical value approach</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C06</td><td>Hypothesis testing: the p-value approach</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C07</td><td>Inference: two-population problems</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">C08</td><td>Advanced topics: power by simulation</td><td class="link">[<a>slides</a>]</td></tr>
 <tr class="week"><td colspan="3">Part D: Linear regression</td></tr>
-<tr><td class="link">D01 [<a>slides</a>]</td><td>Simple linear regression (1)</td><td></td></tr>
-<tr><td class="link">D02 [<a>slides</a>]</td><td>Simple linear regression (2)</td><td></td></tr>
-<tr><td class="link">D03 [<a>slides</a>]</td><td>Inference for simple linear regression</td><td></td></tr>
-<tr><td class="link">D04 [<a>slides</a>]</td><td>Multiple linear regression</td><td></td></tr>
-<tr><td class="link">D05 [<a>slides</a>]</td><td>Prediction and the bias-variance tradeoff</td><td></td></tr>
+<tr><td class="code">D01</td><td>Simple linear regression (1)</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">D02</td><td>Simple linear regression (2)</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">D03</td><td>Inference for simple linear regression</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">D04</td><td>Multiple linear regression</td><td class="link">[<a>slides</a>]</td></tr>
+<tr><td class="code">D05</td><td>Prediction and the bias-variance tradeoff</td><td class="link">[<a>slides</a>]</td></tr>
 
 </table>
 ```
