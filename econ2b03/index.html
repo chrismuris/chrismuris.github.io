@@ -2,21 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.36">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-04-05">
 
-<title>ECON 2B03: Introduction to Data Analysis and Statistics – Chris Muris</title>
+<title>ECON 2B03: Analysis of Economic Data – Chris Muris</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,18 +38,19 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-3b8594ce642661f254bb7f34347b078f.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-e82755f2400556ae0560c000a3ada0d8.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-3b8594ce642661f254bb7f34347b078f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-cd60ef214e51e64c30c969bba2142144.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-ad796522ae2b08c34006e566d152aeba.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-cd60ef214e51e64c30c969bba2142144.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-cf4165a72edcde697977f6c83afad74f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-cf4165a72edcde697977f6c83afad74f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-cf4165a72edcde697977f6c83afad74f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b81fd49ddf4848298f2e5ef5888c4e64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b81fd49ddf4848298f2e5ef5888c4e64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b81fd49ddf4848298f2e5ef5888c4e64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,11 +84,11 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="floating nav-fixed fullcontent quarto-light">
+<body class="floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
@@ -99,33 +102,26 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    
-</nav>
+  
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">ECON 2B03: Introduction to Data Analysis and Statistics</h1>
+<h1 class="title">ECON 2B03: Analysis of Economic Data</h1>
+<p class="subtitle lead">Winter 2027, McMaster University</p>
 </div>
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
 
     
-    <div>
-    <div class="quarto-title-meta-heading">Published</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">April 5, 2026</p>
-    </div>
-  </div>
   
     
   </div>
@@ -135,138 +131,186 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This is the course website for ECON2B03. I only update it when I’m teaching the course.</p>
+<p>Textbooks (both free online):</p>
 <ul>
-<li><a href="schedule.pdf">Course schedule (PDF)</a></li>
-<li><a href="course-info.pdf">Course information (PDF)</a></li>
+<li>Shafer and Zhang, <a href="https://open.umn.edu/opentextbooks/textbooks/introductory-statistics" target="_blank"><em>Introductory Statistics</em></a> (SZ)</li>
+<li>Çetinkaya-Rundel and Hardin, <a href="https://www.openintro.org/book/ims/" target="_blank"><em>Introduction to Modern Statistics</em></a> (IMS)</li>
 </ul>
-<p>Below are the slides and notes, organized by part.</p>
-<div class="slides-table">
-<table class="caption-top table">
+<!--
+Posting: render the deck in mcmaster-2b03, copy <ID>.html, <ID>_files/ and its figures/ to slides/<Part folder>/, then give its "slides" link the href and add the readings.
+-->
+<style>
+#quarto-header, footer.footer { display: none !important; }
+body { padding-top: 0 !important; }
+.sched { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+.sched td { padding: 0.4rem 0.7rem; vertical-align: top; border-bottom: 1px solid #e5e5e5; }
+.sched tr.week td { background: #f4f4f4; font-weight: 600; padding-top: 0.8rem; border-bottom: 1px solid #ccc; }
+.sched td.link { white-space: nowrap; width: 16rem; }
+.upd { color: #888; font-size: 0.85em; }
+.nolink, .sched a:not([href]) { color: #999; text-decoration: none; cursor: default; }
+</style>
+<p>Slides are posted as they are ready. Lecture codes (A01, A02, ...) match the course schedule.</p>
+<table class="sched caption-top table">
 <tbody>
-<tr class="odd">
-<td><strong>Part A: Descriptive Statistics</strong></td>
-<td style="text-align: center;"></td>
+<tr class="week odd">
+<td colspan="3">Part A: Descriptive statistics</td>
 </tr>
 <tr class="even">
-<td>� A01: Principles of Data</td>
-<td style="text-align: center;"><a href="slides/A_Descriptive_statistics/A01.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">A01 [<a href="slides/A_Descriptive_Statistics/A01.html">slides</a>] <span class="upd">(updated Dec 18, 2026)</span></td>
+<td>Introduction to 2B03</td>
+<td>Read: IMS 1; SZ 1.1</td>
 </tr>
 <tr class="odd">
-<td>� A02: Data</td>
-<td style="text-align: center;"><a href="slides/A_Descriptive_statistics/A02.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">A02 [<a href="slides/A_Descriptive_Statistics/A02.html">slides</a>] <span class="upd">(updated Dec 18, 2026)</span></td>
+<td>Data</td>
+<td>Read: IMS 1, 2; SZ 1.1, 1.2</td>
 </tr>
 <tr class="even">
-<td>� A03: Categorical data</td>
-<td style="text-align: center;"><a href="slides/A_Descriptive_statistics/A03.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">A03 [<span>slides</span>]</td>
+<td>Categorical data</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� A04: Numerical data (1)</td>
-<td style="text-align: center;"><a href="slides/A_Descriptive_statistics/A04.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">A04 [<span>slides</span>]</td>
+<td>Numerical data (1)</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� A05: Numerical data (2)</td>
-<td style="text-align: center;"><a href="slides/A_Descriptive_statistics/A05.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">A05 [<span>slides</span>]</td>
+<td>Numerical data (2)</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� A06: Numerical data (3)</td>
-<td style="text-align: center;"><a href="slides/A_Descriptive_statistics/A06.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">A06 [<span>slides</span>]</td>
+<td>Numerical data (3)</td>
+<td></td>
 </tr>
 <tr class="even">
-<td><strong>Part B: Probability Theory</strong></td>
-<td style="text-align: center;"></td>
+<td class="link">A07 [<span>slides</span>]</td>
+<td>Case study: the gender wage gap</td>
+<td></td>
+</tr>
+<tr class="week odd">
+<td colspan="3">Part B: Probability theory</td>
+</tr>
+<tr class="even">
+<td class="link">B01 [<span>slides</span>]</td>
+<td>Introduction to probability theory</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� B01: Probability Concepts</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B01.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B02 [<span>slides</span>]</td>
+<td>Conditional probability</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� B02: Conditional Probability</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B02.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B03 [<span>slides</span>]</td>
+<td>Discrete random variables</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� B03: Discrete Random Variables</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B03.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B04 [<span>slides</span>]</td>
+<td>The binomial distribution</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� B04: The binomial distribution</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B04.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B05 [<span>slides</span>]</td>
+<td>Continuous random variables</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� B05: Continuous random variables</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B05.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B06 [<span>slides</span>]</td>
+<td>The normal distribution</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� B06: Normal distribution</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B06.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B07 [<span>slides</span>]</td>
+<td>Normal tail areas</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� B07: Normal tail areas</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B07.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B08 [<span>slides</span>]</td>
+<td>Sampling</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� B08: Sampling</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B08.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">B09 [<span>slides</span>]</td>
+<td>The central limit theorem</td>
+<td></td>
+</tr>
+<tr class="week odd">
+<td colspan="3">Part C: Inferential statistics</td>
+</tr>
+<tr class="even">
+<td class="link">C01 [<span>slides</span>]</td>
+<td>Confidence intervals</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� B09: The central limit theorem</td>
-<td style="text-align: center;"><a href="slides/B_Probability_theory/B09.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">C02 [<span>slides</span>]</td>
+<td>Confidence intervals: means and proportions</td>
+<td></td>
 </tr>
 <tr class="even">
-<td><strong>Part C: Inferential Statistics</strong></td>
-<td style="text-align: center;"></td>
+<td class="link">C03 [<span>slides</span>]</td>
+<td>Small samples and the t distribution</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� C01: Confidence intervals</td>
-<td style="text-align: center;"><a href="slides/C_Inferential_Statistics/C01.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">C04 [<span>slides</span>]</td>
+<td>Introduction to hypothesis testing</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� C02: Confidence intervals: means and proportions</td>
-<td style="text-align: center;"><a href="slides/C_Inferential_Statistics/C02.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">C05 [<span>slides</span>]</td>
+<td>Hypothesis testing: the critical value approach</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� C03: Introduction to hypothesis testing</td>
-<td style="text-align: center;"><a href="slides/C_Inferential_Statistics/C03.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">C06 [<span>slides</span>]</td>
+<td>Hypothesis testing: the p-value approach</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� C04: The critical value approach</td>
-<td style="text-align: center;"><a href="slides/C_Inferential_Statistics/C04.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">C07 [<span>slides</span>]</td>
+<td>Inference: two-population problems</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� C05: The p-value approach</td>
-<td style="text-align: center;"><a href="slides/C_Inferential_Statistics/C05.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">C08 [<span>slides</span>]</td>
+<td>Advanced topics: power by simulation</td>
+<td></td>
 </tr>
-<tr class="even">
-<td>� C06: Inference in two-population problems</td>
-<td style="text-align: center;"><a href="slides/C_Inferential_Statistics/C06.html" target="_blank" rel="noopener">slides</a></td>
-</tr>
-<tr class="odd">
-<td><strong>Part D: Linear Regression</strong></td>
-<td style="text-align: center;"></td>
-</tr>
-<tr class="even">
-<td>� D01: Correlation and visual association</td>
-<td style="text-align: center;"><a href="slides/D_Linear_regression/D01.html" target="_blank" rel="noopener">slides</a></td>
+<tr class="week even">
+<td colspan="3">Part D: Linear regression</td>
 </tr>
 <tr class="odd">
-<td>� D02: Fitting the simple regression line</td>
-<td style="text-align: center;"><a href="slides/D_Linear_regression/D02.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">D01 [<span>slides</span>]</td>
+<td>Simple linear regression (1)</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� D03: Inference for simple linear regression</td>
-<td style="text-align: center;"><a href="slides/D_Linear_regression/D03.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">D02 [<span>slides</span>]</td>
+<td>Simple linear regression (2)</td>
+<td></td>
 </tr>
 <tr class="odd">
-<td>� D04: Multiple linear regression</td>
-<td style="text-align: center;"><a href="slides/D_Linear_regression/D04.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">D03 [<span>slides</span>]</td>
+<td>Inference for simple linear regression</td>
+<td></td>
 </tr>
 <tr class="even">
-<td>� D05: Prediction and the bias-variance tradeoff</td>
-<td style="text-align: center;"><a href="slides/D_Linear_regression/D05.html" target="_blank" rel="noopener">slides</a></td>
+<td class="link">D04 [<span>slides</span>]</td>
+<td>Multiple linear regression</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td class="link">D05 [<span>slides</span>]</td>
+<td>Prediction and the bias-variance tradeoff</td>
+<td></td>
 </tr>
 </tbody>
 </table>
-</div>
 
 
 
@@ -345,11 +389,30 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp('/' + window.location.host + '/');
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -363,8 +426,70 @@ ul.task-list li input[type="checkbox"] {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -378,6 +503,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -540,44 +666,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -675,6 +811,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
