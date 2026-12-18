@@ -6,23 +6,26 @@
 <script src="A02_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="A02_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="A02_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="A02_files/libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.36">
+<link href="A02_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
   <title>Data</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="A02_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="A02_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -97,7 +100,7 @@
     code span.vs { color: #20794d; } /* VerbatimString */
     code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
-  <link rel="stylesheet" href="A02_files/libs/revealjs/dist/theme/quarto-19cae97d846821febc168bcc41c84972.css">
+  <link rel="stylesheet" href="A02_files/libs/revealjs/dist/theme/quarto-5686e59cfc00f5c0b72bd4bf8e21af87.css">
   <link rel="stylesheet" href="../styles.css">
   <link href="A02_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="A02_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -200,7 +203,7 @@
 
 <section id="title-slide" class="quarto-title-block center">
   <h1 class="title">Data</h1>
-  <p class="subtitle">ECON 2B03, Winter 2026<br>Part A | Lecture 2<br>Chris Muris, McMaster University</p>
+  <p class="subtitle">ECON 2B03, Winter 2027<br>Part A | Lecture 2<br>Chris Muris, McMaster University</p>
 
 <div class="quarto-title-authors">
 </div>
@@ -237,23 +240,23 @@
 <h1>Agenda</h1>
 
 </section>
-<section id="roadmap" class="slide level2 scrollable">
+<section id="roadmap" class="slide level2">
 <h2>Roadmap</h2>
 <ul>
 <li>Previously, we:
-<ol type="1">
-<li>Discussed course objectives and organization</li>
-</ol></li>
+<ul>
+<li>discussed course objectives and organization</li>
+</ul></li>
 </ul>
 <div class="fragment">
 <ul>
 <li>This lecture, we:
-<ol type="1">
-<li>Review basic definitions and concepts in statistics</li>
-<li>See the <em>grand picture of statistics</em></li>
-<li>Discuss experiments and observational studies</li>
-<li>Set up a self-study on <em>sampling</em></li>
-</ol></li>
+<ul>
+<li>review basic definitions and concepts in statistics</li>
+<li>see the <em>grand picture of statistics</em></li>
+<li>discuss experiments and observational studies</li>
+<li>set up a self-study on <em>sampling</em></li>
+</ul></li>
 </ul>
 </div>
 </section>
@@ -267,7 +270,7 @@
 <section id="overview" class="slide level2 scrollable">
 <h2>Overview</h2>
 <ul>
-<li>Why this matters: understanding data types and study designs is the first step in any statistical analysis — it determines which methods are appropriate.</li>
+<li>Why this matters: understanding data types and study designs is the first step in any statistical analysis: it determines which methods are appropriate.</li>
 <li>What you will learn:
 <ol type="1">
 <li>key definitions: population, sample, parameter, statistic, and variable types</li>
@@ -323,7 +326,6 @@
 </section>
 <section class="slide level2">
 
-<div title="Car values">
 <div class="callout callout-tip no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -345,7 +347,6 @@
 </div>
 </div>
 </div>
-</div>
 </section>
 <section class="slide level2">
 
@@ -362,7 +363,6 @@
 </section>
 <section class="slide level2">
 
-<div title="Car values (continued)">
 <div class="callout callout-tip no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -382,7 +382,6 @@
 </div>
 </div>
 </div>
-</div>
 </section>
 <section class="slide level2">
 
@@ -393,7 +392,6 @@
 <img data-src="figures/types_of_variables.png" style="width:70.0%" class="r-stretch"></section>
 <section class="slide level2">
 
-<div title="Car colors">
 <div class="callout callout-tip no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -406,8 +404,6 @@
 </div>
 </div>
 </div>
-</div>
-<div title="Year of study">
 <div class="callout callout-tip no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -420,11 +416,10 @@
 </div>
 </div>
 </div>
-</div>
 </section>
 <section class="slide level2">
 
-<div class="exercise-callout" title="Exercise: variable types (Oreopoulos 2011)">
+<div class="exercise-callout">
 <div class="callout callout-important no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -470,7 +465,7 @@
 <li><p>Larger samples tend to give more stable estimates</p></li>
 <li><p>This uncertainty is why we use probability and confidence intervals</p></li>
 </ul>
-<div class="exercise-callout" title="Exercise: sampling variability">
+<div class="exercise-callout">
 <div class="callout callout-important no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -561,27 +556,27 @@
 <li>Let us look at the first ten rows of the data:</li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href=""></a>stent365 <span class="sc">|&gt;</span></span>
-<span id="cb1-2"><a href=""></a>    <span class="fu">slice_sample</span>(<span class="at">n =</span> <span class="dv">10</span>) <span class="sc">|&gt;</span></span>
-<span id="cb1-3"><a href=""></a>    <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="" aria-label="1"></a>stent365 <span class="sc">|&gt;</span></span>
+<span id="cb1-2"><a href="" aria-label="2"></a>    <span class="fu">slice_sample</span>(<span class="at">n =</span> <span class="dv">10</span>) <span class="sc">|&gt;</span></span>
+<span id="cb1-3"><a href="" aria-label="3"></a>    <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="tsgkzzgyve" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#tsgkzzgyve table {
+<div id="iuekqjizes" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#iuekqjizes table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#tsgkzzgyve thead, #tsgkzzgyve tbody, #tsgkzzgyve tfoot, #tsgkzzgyve tr, #tsgkzzgyve td, #tsgkzzgyve th {
+#iuekqjizes thead, #iuekqjizes tbody, #iuekqjizes tfoot, #iuekqjizes tr, #iuekqjizes td, #iuekqjizes th {
   border-style: none;
 }
 
-#tsgkzzgyve p {
+#iuekqjizes p {
   margin: 0;
   padding: 0;
 }
 
-#tsgkzzgyve .gt_table {
+#iuekqjizes .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -607,12 +602,12 @@
   border-left-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_caption {
+#iuekqjizes .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#tsgkzzgyve .gt_title {
+#iuekqjizes .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -624,7 +619,7 @@
   border-bottom-width: 0;
 }
 
-#tsgkzzgyve .gt_subtitle {
+#iuekqjizes .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -636,7 +631,7 @@
   border-top-width: 0;
 }
 
-#tsgkzzgyve .gt_heading {
+#iuekqjizes .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -648,13 +643,13 @@
   border-right-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_bottom_border {
+#iuekqjizes .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_col_headings {
+#iuekqjizes .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -669,7 +664,7 @@
   border-right-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_col_heading {
+#iuekqjizes .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -689,7 +684,7 @@
   overflow-x: hidden;
 }
 
-#tsgkzzgyve .gt_column_spanner_outer {
+#iuekqjizes .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -701,15 +696,15 @@
   padding-right: 4px;
 }
 
-#tsgkzzgyve .gt_column_spanner_outer:first-child {
+#iuekqjizes .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#tsgkzzgyve .gt_column_spanner_outer:last-child {
+#iuekqjizes .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#tsgkzzgyve .gt_column_spanner {
+#iuekqjizes .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -721,11 +716,11 @@
   width: 100%;
 }
 
-#tsgkzzgyve .gt_spanner_row {
+#iuekqjizes .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#tsgkzzgyve .gt_group_heading {
+#iuekqjizes .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -751,7 +746,7 @@
   text-align: left;
 }
 
-#tsgkzzgyve .gt_empty_group_heading {
+#iuekqjizes .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -766,15 +761,15 @@
   vertical-align: middle;
 }
 
-#tsgkzzgyve .gt_from_md > :first-child {
+#iuekqjizes .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#tsgkzzgyve .gt_from_md > :last-child {
+#iuekqjizes .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#tsgkzzgyve .gt_row {
+#iuekqjizes .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -793,7 +788,7 @@
   overflow-x: hidden;
 }
 
-#tsgkzzgyve .gt_stub {
+#iuekqjizes .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -806,7 +801,7 @@
   padding-right: 5px;
 }
 
-#tsgkzzgyve .gt_stub_row_group {
+#iuekqjizes .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -820,15 +815,15 @@
   vertical-align: top;
 }
 
-#tsgkzzgyve .gt_row_group_first td {
+#iuekqjizes .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#tsgkzzgyve .gt_row_group_first th {
+#iuekqjizes .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#tsgkzzgyve .gt_summary_row {
+#iuekqjizes .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -838,16 +833,16 @@
   padding-right: 5px;
 }
 
-#tsgkzzgyve .gt_first_summary_row {
+#iuekqjizes .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_first_summary_row.thick {
+#iuekqjizes .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#tsgkzzgyve .gt_last_summary_row {
+#iuekqjizes .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -857,7 +852,7 @@
   border-bottom-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_grand_summary_row {
+#iuekqjizes .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -867,7 +862,7 @@
   padding-right: 5px;
 }
 
-#tsgkzzgyve .gt_first_grand_summary_row {
+#iuekqjizes .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -877,7 +872,7 @@
   border-top-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_last_grand_summary_row_top {
+#iuekqjizes .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -887,11 +882,11 @@
   border-bottom-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_striped {
+#iuekqjizes .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#tsgkzzgyve .gt_table_body {
+#iuekqjizes .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -900,7 +895,7 @@
   border-bottom-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_footnotes {
+#iuekqjizes .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -914,7 +909,7 @@
   border-right-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_footnote {
+#iuekqjizes .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -923,7 +918,7 @@
   padding-right: 5px;
 }
 
-#tsgkzzgyve .gt_sourcenotes {
+#iuekqjizes .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -937,7 +932,7 @@
   border-right-color: #D3D3D3;
 }
 
-#tsgkzzgyve .gt_sourcenote {
+#iuekqjizes .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -945,72 +940,72 @@
   padding-right: 5px;
 }
 
-#tsgkzzgyve .gt_left {
+#iuekqjizes .gt_left {
   text-align: left;
 }
 
-#tsgkzzgyve .gt_center {
+#iuekqjizes .gt_center {
   text-align: center;
 }
 
-#tsgkzzgyve .gt_right {
+#iuekqjizes .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#tsgkzzgyve .gt_font_normal {
+#iuekqjizes .gt_font_normal {
   font-weight: normal;
 }
 
-#tsgkzzgyve .gt_font_bold {
+#iuekqjizes .gt_font_bold {
   font-weight: bold;
 }
 
-#tsgkzzgyve .gt_font_italic {
+#iuekqjizes .gt_font_italic {
   font-style: italic;
 }
 
-#tsgkzzgyve .gt_super {
+#iuekqjizes .gt_super {
   font-size: 65%;
 }
 
-#tsgkzzgyve .gt_footnote_marks {
+#iuekqjizes .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#tsgkzzgyve .gt_asterisk {
+#iuekqjizes .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#tsgkzzgyve .gt_indent_1 {
+#iuekqjizes .gt_indent_1 {
   text-indent: 5px;
 }
 
-#tsgkzzgyve .gt_indent_2 {
+#iuekqjizes .gt_indent_2 {
   text-indent: 10px;
 }
 
-#tsgkzzgyve .gt_indent_3 {
+#iuekqjizes .gt_indent_3 {
   text-indent: 15px;
 }
 
-#tsgkzzgyve .gt_indent_4 {
+#iuekqjizes .gt_indent_4 {
   text-indent: 20px;
 }
 
-#tsgkzzgyve .gt_indent_5 {
+#iuekqjizes .gt_indent_5 {
   text-indent: 25px;
 }
 
-#tsgkzzgyve .katex-display {
+#iuekqjizes .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#tsgkzzgyve div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#iuekqjizes div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1024,30 +1019,6 @@
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
-<td class="gt_row gt_center" headers="group">control</td>
-<td class="gt_row gt_center" headers="outcome">no event</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_center" headers="group">control</td>
-<td class="gt_row gt_center" headers="outcome">no event</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_center" headers="group">treatment</td>
-<td class="gt_row gt_center" headers="outcome">no event</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_center" headers="group">treatment</td>
-<td class="gt_row gt_center" headers="outcome">no event</td>
-</tr>
-<tr class="odd">
-<td class="gt_row gt_center" headers="group">treatment</td>
-<td class="gt_row gt_center" headers="outcome">no event</td>
-</tr>
-<tr class="even">
-<td class="gt_row gt_center" headers="group">treatment</td>
-<td class="gt_row gt_center" headers="outcome">no event</td>
-</tr>
-<tr class="odd">
 <td class="gt_row gt_center" headers="group">treatment</td>
 <td class="gt_row gt_center" headers="outcome">no event</td>
 </tr>
@@ -1060,7 +1031,31 @@
 <td class="gt_row gt_center" headers="outcome">no event</td>
 </tr>
 <tr class="even">
-<td class="gt_row gt_center" headers="group">treatment</td>
+<td class="gt_row gt_center" headers="group">control</td>
+<td class="gt_row gt_center" headers="outcome">no event</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="group">control</td>
+<td class="gt_row gt_center" headers="outcome">no event</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="group">control</td>
+<td class="gt_row gt_center" headers="outcome">no event</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="group">control</td>
+<td class="gt_row gt_center" headers="outcome">no event</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="group">control</td>
+<td class="gt_row gt_center" headers="outcome">no event</td>
+</tr>
+<tr class="odd">
+<td class="gt_row gt_center" headers="group">control</td>
+<td class="gt_row gt_center" headers="outcome">no event</td>
+</tr>
+<tr class="even">
+<td class="gt_row gt_center" headers="group">control</td>
 <td class="gt_row gt_center" headers="outcome">no event</td>
 </tr>
 </tbody>
@@ -1076,30 +1071,30 @@
 <li>We can stare at the 451 rows. Or, look at a summary:</li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href=""></a>stent365 <span class="sc">|&gt;</span></span>
-<span id="cb2-2"><a href=""></a>    <span class="fu">tabyl</span>(group, outcome) <span class="sc">|&gt;</span></span>
-<span id="cb2-3"><a href=""></a>    <span class="fu">adorn_percentages</span>(<span class="st">"row"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb2-4"><a href=""></a>    <span class="fu">adorn_pct_formatting</span>(<span class="at">digits =</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
-<span id="cb2-5"><a href=""></a>    <span class="fu">adorn_ns</span>() <span class="sc">|&gt;</span></span>
-<span id="cb2-6"><a href=""></a>    <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="" aria-label="1"></a>stent365 <span class="sc">|&gt;</span></span>
+<span id="cb2-2"><a href="" aria-label="2"></a>    <span class="fu">tabyl</span>(group, outcome) <span class="sc">|&gt;</span></span>
+<span id="cb2-3"><a href="" aria-label="3"></a>    <span class="fu">adorn_percentages</span>(<span class="st">"row"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb2-4"><a href="" aria-label="4"></a>    <span class="fu">adorn_pct_formatting</span>(<span class="at">digits =</span> <span class="dv">1</span>) <span class="sc">|&gt;</span></span>
+<span id="cb2-5"><a href="" aria-label="5"></a>    <span class="fu">adorn_ns</span>() <span class="sc">|&gt;</span></span>
+<span id="cb2-6"><a href="" aria-label="6"></a>    <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="wdoeyxqndi" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#wdoeyxqndi table {
+<div id="umtmcalylf" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#umtmcalylf table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#wdoeyxqndi thead, #wdoeyxqndi tbody, #wdoeyxqndi tfoot, #wdoeyxqndi tr, #wdoeyxqndi td, #wdoeyxqndi th {
+#umtmcalylf thead, #umtmcalylf tbody, #umtmcalylf tfoot, #umtmcalylf tr, #umtmcalylf td, #umtmcalylf th {
   border-style: none;
 }
 
-#wdoeyxqndi p {
+#umtmcalylf p {
   margin: 0;
   padding: 0;
 }
 
-#wdoeyxqndi .gt_table {
+#umtmcalylf .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1125,12 +1120,12 @@
   border-left-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_caption {
+#umtmcalylf .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#wdoeyxqndi .gt_title {
+#umtmcalylf .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1142,7 +1137,7 @@
   border-bottom-width: 0;
 }
 
-#wdoeyxqndi .gt_subtitle {
+#umtmcalylf .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1154,7 +1149,7 @@
   border-top-width: 0;
 }
 
-#wdoeyxqndi .gt_heading {
+#umtmcalylf .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1166,13 +1161,13 @@
   border-right-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_bottom_border {
+#umtmcalylf .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_col_headings {
+#umtmcalylf .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1187,7 +1182,7 @@
   border-right-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_col_heading {
+#umtmcalylf .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1207,7 +1202,7 @@
   overflow-x: hidden;
 }
 
-#wdoeyxqndi .gt_column_spanner_outer {
+#umtmcalylf .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1219,15 +1214,15 @@
   padding-right: 4px;
 }
 
-#wdoeyxqndi .gt_column_spanner_outer:first-child {
+#umtmcalylf .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#wdoeyxqndi .gt_column_spanner_outer:last-child {
+#umtmcalylf .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#wdoeyxqndi .gt_column_spanner {
+#umtmcalylf .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1239,11 +1234,11 @@
   width: 100%;
 }
 
-#wdoeyxqndi .gt_spanner_row {
+#umtmcalylf .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#wdoeyxqndi .gt_group_heading {
+#umtmcalylf .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1269,7 +1264,7 @@
   text-align: left;
 }
 
-#wdoeyxqndi .gt_empty_group_heading {
+#umtmcalylf .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1284,15 +1279,15 @@
   vertical-align: middle;
 }
 
-#wdoeyxqndi .gt_from_md > :first-child {
+#umtmcalylf .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#wdoeyxqndi .gt_from_md > :last-child {
+#umtmcalylf .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#wdoeyxqndi .gt_row {
+#umtmcalylf .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1311,7 +1306,7 @@
   overflow-x: hidden;
 }
 
-#wdoeyxqndi .gt_stub {
+#umtmcalylf .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1324,7 +1319,7 @@
   padding-right: 5px;
 }
 
-#wdoeyxqndi .gt_stub_row_group {
+#umtmcalylf .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1338,15 +1333,15 @@
   vertical-align: top;
 }
 
-#wdoeyxqndi .gt_row_group_first td {
+#umtmcalylf .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#wdoeyxqndi .gt_row_group_first th {
+#umtmcalylf .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#wdoeyxqndi .gt_summary_row {
+#umtmcalylf .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1356,16 +1351,16 @@
   padding-right: 5px;
 }
 
-#wdoeyxqndi .gt_first_summary_row {
+#umtmcalylf .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_first_summary_row.thick {
+#umtmcalylf .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#wdoeyxqndi .gt_last_summary_row {
+#umtmcalylf .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1375,7 +1370,7 @@
   border-bottom-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_grand_summary_row {
+#umtmcalylf .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1385,7 +1380,7 @@
   padding-right: 5px;
 }
 
-#wdoeyxqndi .gt_first_grand_summary_row {
+#umtmcalylf .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1395,7 +1390,7 @@
   border-top-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_last_grand_summary_row_top {
+#umtmcalylf .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1405,11 +1400,11 @@
   border-bottom-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_striped {
+#umtmcalylf .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#wdoeyxqndi .gt_table_body {
+#umtmcalylf .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1418,7 +1413,7 @@
   border-bottom-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_footnotes {
+#umtmcalylf .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1432,7 +1427,7 @@
   border-right-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_footnote {
+#umtmcalylf .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1441,7 +1436,7 @@
   padding-right: 5px;
 }
 
-#wdoeyxqndi .gt_sourcenotes {
+#umtmcalylf .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1455,7 +1450,7 @@
   border-right-color: #D3D3D3;
 }
 
-#wdoeyxqndi .gt_sourcenote {
+#umtmcalylf .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1463,72 +1458,72 @@
   padding-right: 5px;
 }
 
-#wdoeyxqndi .gt_left {
+#umtmcalylf .gt_left {
   text-align: left;
 }
 
-#wdoeyxqndi .gt_center {
+#umtmcalylf .gt_center {
   text-align: center;
 }
 
-#wdoeyxqndi .gt_right {
+#umtmcalylf .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#wdoeyxqndi .gt_font_normal {
+#umtmcalylf .gt_font_normal {
   font-weight: normal;
 }
 
-#wdoeyxqndi .gt_font_bold {
+#umtmcalylf .gt_font_bold {
   font-weight: bold;
 }
 
-#wdoeyxqndi .gt_font_italic {
+#umtmcalylf .gt_font_italic {
   font-style: italic;
 }
 
-#wdoeyxqndi .gt_super {
+#umtmcalylf .gt_super {
   font-size: 65%;
 }
 
-#wdoeyxqndi .gt_footnote_marks {
+#umtmcalylf .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#wdoeyxqndi .gt_asterisk {
+#umtmcalylf .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#wdoeyxqndi .gt_indent_1 {
+#umtmcalylf .gt_indent_1 {
   text-indent: 5px;
 }
 
-#wdoeyxqndi .gt_indent_2 {
+#umtmcalylf .gt_indent_2 {
   text-indent: 10px;
 }
 
-#wdoeyxqndi .gt_indent_3 {
+#umtmcalylf .gt_indent_3 {
   text-indent: 15px;
 }
 
-#wdoeyxqndi .gt_indent_4 {
+#umtmcalylf .gt_indent_4 {
   text-indent: 20px;
 }
 
-#wdoeyxqndi .gt_indent_5 {
+#umtmcalylf .gt_indent_5 {
   text-indent: 25px;
 }
 
-#wdoeyxqndi .katex-display {
+#umtmcalylf .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#wdoeyxqndi div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#umtmcalylf div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1544,12 +1539,12 @@
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_center" headers="group">control</td>
-<td class="gt_row gt_right" headers="no event">87.7% (199)</td>
+<td class="gt_row gt_right" headers="no-event">87.7% (199)</td>
 <td class="gt_row gt_right" headers="stroke">12.3% (28)</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_center" headers="group">treatment</td>
-<td class="gt_row gt_right" headers="no event">79.9% (179)</td>
+<td class="gt_row gt_right" headers="no-event">79.9% (179)</td>
 <td class="gt_row gt_right" headers="stroke">20.1% (45)</td>
 </tr>
 </tbody>
@@ -1597,28 +1592,28 @@
 <li>Find one numerical and one categorical variable</li>
 </ol>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href=""></a><span class="fu">data</span>(<span class="st">"county"</span>)</span>
-<span id="cb3-2"><a href=""></a>county <span class="sc">|&gt;</span></span>
-<span id="cb3-3"><a href=""></a>    <span class="fu">slice_sample</span>(<span class="at">n =</span> <span class="dv">5</span>) <span class="sc">|&gt;</span></span>
-<span id="cb3-4"><a href=""></a>    <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="" aria-label="1"></a><span class="fu">data</span>(<span class="st">"county"</span>)</span>
+<span id="cb3-2"><a href="" aria-label="2"></a>county <span class="sc">|&gt;</span></span>
+<span id="cb3-3"><a href="" aria-label="3"></a>    <span class="fu">slice_sample</span>(<span class="at">n =</span> <span class="dv">5</span>) <span class="sc">|&gt;</span></span>
+<span id="cb3-4"><a href="" aria-label="4"></a>    <span class="fu">gt</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="jxjuopcczp" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#jxjuopcczp table {
+<div id="pmzhvxutch" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#pmzhvxutch table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#jxjuopcczp thead, #jxjuopcczp tbody, #jxjuopcczp tfoot, #jxjuopcczp tr, #jxjuopcczp td, #jxjuopcczp th {
+#pmzhvxutch thead, #pmzhvxutch tbody, #pmzhvxutch tfoot, #pmzhvxutch tr, #pmzhvxutch td, #pmzhvxutch th {
   border-style: none;
 }
 
-#jxjuopcczp p {
+#pmzhvxutch p {
   margin: 0;
   padding: 0;
 }
 
-#jxjuopcczp .gt_table {
+#pmzhvxutch .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1644,12 +1639,12 @@
   border-left-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_caption {
+#pmzhvxutch .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#jxjuopcczp .gt_title {
+#pmzhvxutch .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1661,7 +1656,7 @@
   border-bottom-width: 0;
 }
 
-#jxjuopcczp .gt_subtitle {
+#pmzhvxutch .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1673,7 +1668,7 @@
   border-top-width: 0;
 }
 
-#jxjuopcczp .gt_heading {
+#pmzhvxutch .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1685,13 +1680,13 @@
   border-right-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_bottom_border {
+#pmzhvxutch .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_col_headings {
+#pmzhvxutch .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1706,7 +1701,7 @@
   border-right-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_col_heading {
+#pmzhvxutch .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1726,7 +1721,7 @@
   overflow-x: hidden;
 }
 
-#jxjuopcczp .gt_column_spanner_outer {
+#pmzhvxutch .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1738,15 +1733,15 @@
   padding-right: 4px;
 }
 
-#jxjuopcczp .gt_column_spanner_outer:first-child {
+#pmzhvxutch .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#jxjuopcczp .gt_column_spanner_outer:last-child {
+#pmzhvxutch .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#jxjuopcczp .gt_column_spanner {
+#pmzhvxutch .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1758,11 +1753,11 @@
   width: 100%;
 }
 
-#jxjuopcczp .gt_spanner_row {
+#pmzhvxutch .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#jxjuopcczp .gt_group_heading {
+#pmzhvxutch .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1788,7 +1783,7 @@
   text-align: left;
 }
 
-#jxjuopcczp .gt_empty_group_heading {
+#pmzhvxutch .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1803,15 +1798,15 @@
   vertical-align: middle;
 }
 
-#jxjuopcczp .gt_from_md > :first-child {
+#pmzhvxutch .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#jxjuopcczp .gt_from_md > :last-child {
+#pmzhvxutch .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#jxjuopcczp .gt_row {
+#pmzhvxutch .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1830,7 +1825,7 @@
   overflow-x: hidden;
 }
 
-#jxjuopcczp .gt_stub {
+#pmzhvxutch .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1843,7 +1838,7 @@
   padding-right: 5px;
 }
 
-#jxjuopcczp .gt_stub_row_group {
+#pmzhvxutch .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1857,15 +1852,15 @@
   vertical-align: top;
 }
 
-#jxjuopcczp .gt_row_group_first td {
+#pmzhvxutch .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#jxjuopcczp .gt_row_group_first th {
+#pmzhvxutch .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#jxjuopcczp .gt_summary_row {
+#pmzhvxutch .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1875,16 +1870,16 @@
   padding-right: 5px;
 }
 
-#jxjuopcczp .gt_first_summary_row {
+#pmzhvxutch .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_first_summary_row.thick {
+#pmzhvxutch .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#jxjuopcczp .gt_last_summary_row {
+#pmzhvxutch .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1894,7 +1889,7 @@
   border-bottom-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_grand_summary_row {
+#pmzhvxutch .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1904,7 +1899,7 @@
   padding-right: 5px;
 }
 
-#jxjuopcczp .gt_first_grand_summary_row {
+#pmzhvxutch .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1914,7 +1909,7 @@
   border-top-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_last_grand_summary_row_top {
+#pmzhvxutch .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1924,11 +1919,11 @@
   border-bottom-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_striped {
+#pmzhvxutch .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#jxjuopcczp .gt_table_body {
+#pmzhvxutch .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1937,7 +1932,7 @@
   border-bottom-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_footnotes {
+#pmzhvxutch .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1951,7 +1946,7 @@
   border-right-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_footnote {
+#pmzhvxutch .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1960,7 +1955,7 @@
   padding-right: 5px;
 }
 
-#jxjuopcczp .gt_sourcenotes {
+#pmzhvxutch .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1974,7 +1969,7 @@
   border-right-color: #D3D3D3;
 }
 
-#jxjuopcczp .gt_sourcenote {
+#pmzhvxutch .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1982,72 +1977,72 @@
   padding-right: 5px;
 }
 
-#jxjuopcczp .gt_left {
+#pmzhvxutch .gt_left {
   text-align: left;
 }
 
-#jxjuopcczp .gt_center {
+#pmzhvxutch .gt_center {
   text-align: center;
 }
 
-#jxjuopcczp .gt_right {
+#pmzhvxutch .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#jxjuopcczp .gt_font_normal {
+#pmzhvxutch .gt_font_normal {
   font-weight: normal;
 }
 
-#jxjuopcczp .gt_font_bold {
+#pmzhvxutch .gt_font_bold {
   font-weight: bold;
 }
 
-#jxjuopcczp .gt_font_italic {
+#pmzhvxutch .gt_font_italic {
   font-style: italic;
 }
 
-#jxjuopcczp .gt_super {
+#pmzhvxutch .gt_super {
   font-size: 65%;
 }
 
-#jxjuopcczp .gt_footnote_marks {
+#pmzhvxutch .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#jxjuopcczp .gt_asterisk {
+#pmzhvxutch .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#jxjuopcczp .gt_indent_1 {
+#pmzhvxutch .gt_indent_1 {
   text-indent: 5px;
 }
 
-#jxjuopcczp .gt_indent_2 {
+#pmzhvxutch .gt_indent_2 {
   text-indent: 10px;
 }
 
-#jxjuopcczp .gt_indent_3 {
+#pmzhvxutch .gt_indent_3 {
   text-indent: 15px;
 }
 
-#jxjuopcczp .gt_indent_4 {
+#pmzhvxutch .gt_indent_4 {
   text-indent: 20px;
 }
 
-#jxjuopcczp .gt_indent_5 {
+#pmzhvxutch .gt_indent_5 {
   text-indent: 25px;
 }
 
-#jxjuopcczp .katex-display {
+#pmzhvxutch .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#jxjuopcczp div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#pmzhvxutch div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -2074,89 +2069,89 @@
 </thead>
 <tbody class="gt_table_body">
 <tr class="odd">
-<td class="gt_row gt_left" headers="name">Johnson County</td>
-<td class="gt_row gt_center" headers="state">Texas</td>
-<td class="gt_row gt_right" headers="pop2000">126811</td>
-<td class="gt_row gt_right" headers="pop2010">150934</td>
-<td class="gt_row gt_right" headers="pop2017">167301</td>
-<td class="gt_row gt_right" headers="pop_change">8.28</td>
-<td class="gt_row gt_right" headers="poverty">11.0</td>
-<td class="gt_row gt_right" headers="homeownership">76.6</td>
-<td class="gt_row gt_right" headers="multi_unit">8.8</td>
-<td class="gt_row gt_right" headers="unemployment_rate">3.77</td>
-<td class="gt_row gt_center" headers="metro">yes</td>
-<td class="gt_row gt_center" headers="median_edu">some_college</td>
-<td class="gt_row gt_right" headers="per_capita_income">26449.82</td>
-<td class="gt_row gt_right" headers="median_hh_income">60458</td>
+<td class="gt_row gt_left" headers="name">Wilkinson County</td>
+<td class="gt_row gt_center" headers="state">Mississippi</td>
+<td class="gt_row gt_right" headers="pop2000">10312</td>
+<td class="gt_row gt_right" headers="pop2010">9878</td>
+<td class="gt_row gt_right" headers="pop2017">8804</td>
+<td class="gt_row gt_right" headers="pop_change">-5.77</td>
+<td class="gt_row gt_right" headers="poverty">38.7</td>
+<td class="gt_row gt_right" headers="homeownership">75.0</td>
+<td class="gt_row gt_right" headers="multi_unit">3.7</td>
+<td class="gt_row gt_right" headers="unemployment_rate">8.71</td>
+<td class="gt_row gt_center" headers="metro">no</td>
+<td class="gt_row gt_center" headers="median_edu">hs_diploma</td>
+<td class="gt_row gt_right" headers="per_capita_income">12639.07</td>
+<td class="gt_row gt_right" headers="median_hh_income">23340</td>
 <td class="gt_row gt_center" headers="smoking_ban">none</td>
 </tr>
 <tr class="even">
-<td class="gt_row gt_left" headers="name">Eureka County</td>
-<td class="gt_row gt_center" headers="state">Nevada</td>
-<td class="gt_row gt_right" headers="pop2000">1651</td>
-<td class="gt_row gt_right" headers="pop2010">1987</td>
-<td class="gt_row gt_right" headers="pop2017">1961</td>
-<td class="gt_row gt_right" headers="pop_change">-4.34</td>
-<td class="gt_row gt_right" headers="poverty">10.0</td>
-<td class="gt_row gt_right" headers="homeownership">73.1</td>
-<td class="gt_row gt_right" headers="multi_unit">6.7</td>
-<td class="gt_row gt_right" headers="unemployment_rate">3.05</td>
+<td class="gt_row gt_left" headers="name">Conway County</td>
+<td class="gt_row gt_center" headers="state">Arkansas</td>
+<td class="gt_row gt_right" headers="pop2000">20336</td>
+<td class="gt_row gt_right" headers="pop2010">21273</td>
+<td class="gt_row gt_right" headers="pop2017">20916</td>
+<td class="gt_row gt_right" headers="pop_change">-0.74</td>
+<td class="gt_row gt_right" headers="poverty">18.5</td>
+<td class="gt_row gt_right" headers="homeownership">75.8</td>
+<td class="gt_row gt_right" headers="multi_unit">6.3</td>
+<td class="gt_row gt_right" headers="unemployment_rate">4.73</td>
 <td class="gt_row gt_center" headers="metro">no</td>
 <td class="gt_row gt_center" headers="median_edu">hs_diploma</td>
-<td class="gt_row gt_right" headers="per_capita_income">34963.56</td>
-<td class="gt_row gt_right" headers="median_hh_income">67159</td>
-<td class="gt_row gt_center" headers="smoking_ban">partial</td>
+<td class="gt_row gt_right" headers="per_capita_income">21757.71</td>
+<td class="gt_row gt_right" headers="median_hh_income">39638</td>
+<td class="gt_row gt_center" headers="smoking_ban">none</td>
 </tr>
 <tr class="odd">
-<td class="gt_row gt_left" headers="name">Greenlee County</td>
-<td class="gt_row gt_center" headers="state">Arizona</td>
-<td class="gt_row gt_right" headers="pop2000">8547</td>
-<td class="gt_row gt_right" headers="pop2010">8437</td>
-<td class="gt_row gt_right" headers="pop2017">9455</td>
-<td class="gt_row gt_right" headers="pop_change">6.33</td>
-<td class="gt_row gt_right" headers="poverty">11.5</td>
-<td class="gt_row gt_right" headers="homeownership">46.9</td>
-<td class="gt_row gt_right" headers="multi_unit">6.1</td>
-<td class="gt_row gt_right" headers="unemployment_rate">5.11</td>
+<td class="gt_row gt_left" headers="name">Sherman County</td>
+<td class="gt_row gt_center" headers="state">Oregon</td>
+<td class="gt_row gt_right" headers="pop2000">1934</td>
+<td class="gt_row gt_right" headers="pop2010">1765</td>
+<td class="gt_row gt_right" headers="pop2017">1758</td>
+<td class="gt_row gt_right" headers="pop_change">1.85</td>
+<td class="gt_row gt_right" headers="poverty">13.7</td>
+<td class="gt_row gt_right" headers="homeownership">67.0</td>
+<td class="gt_row gt_right" headers="multi_unit">4.1</td>
+<td class="gt_row gt_right" headers="unemployment_rate">4.79</td>
 <td class="gt_row gt_center" headers="metro">no</td>
 <td class="gt_row gt_center" headers="median_edu">some_college</td>
-<td class="gt_row gt_right" headers="per_capita_income">25331.52</td>
-<td class="gt_row gt_right" headers="median_hh_income">56298</td>
-<td class="gt_row gt_center" headers="smoking_ban">NA</td>
+<td class="gt_row gt_right" headers="per_capita_income">34187.50</td>
+<td class="gt_row gt_right" headers="median_hh_income">42074</td>
+<td class="gt_row gt_center" headers="smoking_ban">none</td>
 </tr>
 <tr class="even">
-<td class="gt_row gt_left" headers="name">Park County</td>
-<td class="gt_row gt_center" headers="state">Colorado</td>
-<td class="gt_row gt_right" headers="pop2000">14523</td>
-<td class="gt_row gt_right" headers="pop2010">16206</td>
-<td class="gt_row gt_right" headers="pop2017">17905</td>
-<td class="gt_row gt_right" headers="pop_change">10.74</td>
-<td class="gt_row gt_right" headers="poverty">6.6</td>
-<td class="gt_row gt_right" headers="homeownership">87.9</td>
-<td class="gt_row gt_right" headers="multi_unit">1.3</td>
-<td class="gt_row gt_right" headers="unemployment_rate">2.40</td>
-<td class="gt_row gt_center" headers="metro">yes</td>
+<td class="gt_row gt_left" headers="name">Lincoln County</td>
+<td class="gt_row gt_center" headers="state">Wisconsin</td>
+<td class="gt_row gt_right" headers="pop2000">29641</td>
+<td class="gt_row gt_right" headers="pop2010">28743</td>
+<td class="gt_row gt_right" headers="pop2017">27838</td>
+<td class="gt_row gt_right" headers="pop_change">-1.70</td>
+<td class="gt_row gt_right" headers="poverty">9.2</td>
+<td class="gt_row gt_right" headers="homeownership">74.7</td>
+<td class="gt_row gt_right" headers="multi_unit">15.3</td>
+<td class="gt_row gt_right" headers="unemployment_rate">3.58</td>
+<td class="gt_row gt_center" headers="metro">no</td>
 <td class="gt_row gt_center" headers="median_edu">some_college</td>
-<td class="gt_row gt_right" headers="per_capita_income">33579.74</td>
-<td class="gt_row gt_right" headers="median_hh_income">61644</td>
+<td class="gt_row gt_right" headers="per_capita_income">29983.41</td>
+<td class="gt_row gt_right" headers="median_hh_income">54203</td>
 <td class="gt_row gt_center" headers="smoking_ban">partial</td>
 </tr>
 <tr class="odd">
-<td class="gt_row gt_left" headers="name">Butler County</td>
-<td class="gt_row gt_center" headers="state">Nebraska</td>
-<td class="gt_row gt_right" headers="pop2000">8767</td>
-<td class="gt_row gt_right" headers="pop2010">8395</td>
-<td class="gt_row gt_right" headers="pop2017">8053</td>
-<td class="gt_row gt_right" headers="pop_change">-2.15</td>
-<td class="gt_row gt_right" headers="poverty">7.8</td>
-<td class="gt_row gt_right" headers="homeownership">75.3</td>
-<td class="gt_row gt_right" headers="multi_unit">5.1</td>
-<td class="gt_row gt_right" headers="unemployment_rate">2.77</td>
+<td class="gt_row gt_left" headers="name">Lee County</td>
+<td class="gt_row gt_center" headers="state">Iowa</td>
+<td class="gt_row gt_right" headers="pop2000">38052</td>
+<td class="gt_row gt_right" headers="pop2010">35862</td>
+<td class="gt_row gt_right" headers="pop2017">34295</td>
+<td class="gt_row gt_right" headers="pop_change">-2.65</td>
+<td class="gt_row gt_right" headers="poverty">16.3</td>
+<td class="gt_row gt_right" headers="homeownership">74.1</td>
+<td class="gt_row gt_right" headers="multi_unit">15.7</td>
+<td class="gt_row gt_right" headers="unemployment_rate">5.51</td>
 <td class="gt_row gt_center" headers="metro">no</td>
 <td class="gt_row gt_center" headers="median_edu">some_college</td>
-<td class="gt_row gt_right" headers="per_capita_income">27622.75</td>
-<td class="gt_row gt_right" headers="median_hh_income">52448</td>
-<td class="gt_row gt_center" headers="smoking_ban">NA</td>
+<td class="gt_row gt_right" headers="per_capita_income">24508.40</td>
+<td class="gt_row gt_right" headers="median_hh_income">48266</td>
+<td class="gt_row gt_center" headers="smoking_ban">none</td>
 </tr>
 </tbody>
 </table>
@@ -2171,10 +2166,10 @@
 <li>The following scatter plot visualizes the relationship between <code>multi_unit</code> and <code>homeownership</code>:</li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href=""></a>county <span class="sc">|&gt;</span></span>
-<span id="cb4-2"><a href=""></a>    <span class="fu">filter</span>(multi_unit <span class="sc">&lt;</span> <span class="dv">50</span>) <span class="sc">|&gt;</span></span>
-<span id="cb4-3"><a href=""></a>    <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> multi_unit, <span class="at">y =</span> homeownership)) <span class="sc">+</span></span>
-<span id="cb4-4"><a href=""></a>    <span class="fu">geom_point</span>(<span class="at">alpha =</span> <span class="fl">0.2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="" aria-label="1"></a>county <span class="sc">|&gt;</span></span>
+<span id="cb4-2"><a href="" aria-label="2"></a>    <span class="fu">filter</span>(multi_unit <span class="sc">&lt;</span> <span class="dv">50</span>) <span class="sc">|&gt;</span></span>
+<span id="cb4-3"><a href="" aria-label="3"></a>    <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> multi_unit, <span class="at">y =</span> homeownership)) <span class="sc">+</span></span>
+<span id="cb4-4"><a href="" aria-label="4"></a>    <span class="fu">geom_point</span>(<span class="at">alpha =</span> <span class="fl">0.2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 </div>
 <img data-src="A02_files/figure-revealjs/unnamed-chunk-5-1.png" width="960" class="r-stretch"></section>
@@ -2186,7 +2181,7 @@
 <li><strong>Response variable</strong>: outcome of interest</li>
 <li>In the plot above, explanatory = <code>multi_unit</code>, response = <code>homeownership</code></li>
 </ul>
-<div class="exercise-callout" title="Exercise: explanatory variable">
+<div class="exercise-callout">
 <div class="callout callout-important no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2249,7 +2244,7 @@
 </section>
 <section class="slide level2">
 
-<div class="exercise-callout" title="Exercise: education and wages">
+<div class="exercise-callout">
 <div class="callout callout-important no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2278,59 +2273,23 @@
 </div>
 </div>
 </div>
-<ul>
-<li>&lt;!—</li>
-</ul>
-</section>
-<section id="experimental-and-observational-data-in-economics" class="slide level2">
-<h2>Experimental and observational data in economics</h2>
-<ul>
-<li><p><strong>FYI, not for discussion in class.</strong></p></li>
-<li><p>Randomized experiments have gained in popularity in economics, as can be seen in this graph on publications in top academic journals in economics, via Banerjee et al.&nbsp;(2016):</p></li>
-</ul>
-
-<img data-src="figures/banerjee_duflo_kremer_CLT.png" style="width:80.0%" class="r-stretch"></section>
-<section class="slide level2 scrollable">
-
-<ul>
-<li>Economists’ use of randomized experiments includes:</li>
-</ul>
-<ol type="1">
-<li>The study of human behavior in the lab (Nobel prize 2002: Kahnemann and Smith)</li>
-<li>The study of policy interventions in the context of development economics (Nobel prize 2019: Banerjee, Duflo, Kremer)</li>
-<li>A/B testing for tech companies</li>
-</ol>
-<ul>
-<li>and for policy evaluation in many other subfields of economics, such as health economics; the economics of education; labor economics; and in the Oreopoulos example that opened this course.</li>
-</ul>
-</section>
-<section class="slide level2">
-
-<div class="small">
-<ul>
-<li>Still, the majority of empirical work in economics uses observational data, using tools from <em>regression analysis</em>. Even more Nobels for observational data:
-<ul>
-<li><p>2021, Angrist, Card, Imbens, on <em>natural experiments</em></p></li>
-<li><p>2015, Deaton, for analysis of consumption, poverty, and welfare</p></li>
-<li><p>2013, Fama, L.P. Hansen, and Shiller, for empirical analysis of asset prices</p></li>
-<li><p>2011, …</p></li>
-<li><p>2003, …</p></li>
-<li><p>2000, Heckman and McFadden, for microeconometrics and selection</p></li>
-<li><p>1989, …</p></li>
-<li><p>1984, …</p></li>
-<li><p>1980, …</p></li>
-<li><p>1969, Frisch and Tinbergen, for theoretical and applied work with dynamic models for economic processes</p></li>
-<li><p>(The remaining Nobel prizes are for work that has a large economic theory component.)</p></li>
-</ul></li>
-</ul>
-</div>
-<ul>
-<li>–&gt;</li>
-</ul>
+<aside class="notes">
+<p>We come back to this in the A07 case study: comparing wages of women and men in observational data, and asking which other variables (education, occupation) could explain the gap.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section></section>
 <section id="exercises" class="title-slide slide level1 center">
 <h1>Exercises</h1>
-<div class="exercise-callout" title="Exercise: air pollution and birth outcomes (IMS 2.3)">
+<div class="exercise-callout">
 <div class="callout callout-important no-icon callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -2418,7 +2377,7 @@
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\">\u003ckbd>b\u003c/kbd> Toggle Chalkboard\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"6\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\">\u003ckbd>c\u003c/kbd> Toggle Notes Canvas\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"7\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\">\u003ckbd>d\u003c/kbd> Download Drawings\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"8\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'chalkboard': {"buttons":true},
 'smaller': false,
  
@@ -2600,80 +2559,42 @@
       });
     </script>
     
-
     <script>
-
       // htmlwidgets need to know to resize themselves when slides are shown/hidden.
-
       // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
-
       // slide changes (different for each slide format).
-
       (function () {
-
         // dispatch for htmlwidgets
-
         function fireSlideEnter() {
-
           const event = window.document.createEvent("Event");
-
           event.initEvent("slideenter", true, true);
-
           window.document.dispatchEvent(event);
-
         }
-
-    
 
         function fireSlideChanged(previousSlide, currentSlide) {
-
           fireSlideEnter();
 
-    
-
           // dispatch for shiny
-
           if (window.jQuery) {
-
             if (previousSlide) {
-
               window.jQuery(previousSlide).trigger("hidden");
-
             }
-
             if (currentSlide) {
-
               window.jQuery(currentSlide).trigger("shown");
-
             }
-
           }
-
         }
-
-    
 
         // hookup for slidy
-
         if (window.w3c_slidy) {
-
           window.w3c_slidy.add_observer(function (slide_num) {
-
             // slide_num starts at position 1
-
             fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
-
           });
-
         }
 
-    
-
       })();
-
     </script>
-
-    
 
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -2750,7 +2671,8 @@
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -2759,8 +2681,69 @@
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -2774,6 +2757,7 @@
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;
