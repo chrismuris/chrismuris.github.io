@@ -11,7 +11,7 @@ format:
     link-external-icon: false
 ---
 
-Textbook [[pdf](https://direct.mit.edu/books/oa-monograph-pdf/2628575/book_9780262374910.pdf){target="_blank"}]: Huber, [*Causal Analysis: Impact Evaluation and Causal Machine Learning with Applications in R*](https://direct.mit.edu/books/oa-monograph/6207/Causal-AnalysisImpact-Evaluation-and-Causal){target="_blank"}, MIT Press (2023). Optional second source: Cunningham, [*Causal Inference: The Mixtape*](https://mixtape.scunning.com/){target="_blank"}, second edition, online.
+Textbook [[pdf](https://direct.mit.edu/books/oa-monograph-pdf/2628575/book_9780262374910.pdf){target="_blank"}]: Huber, [*Causal Analysis: Impact Evaluation and Causal Machine Learning with Applications in R*](https://direct.mit.edu/books/oa-monograph/6207/Causal-AnalysisImpact-Evaluation-and-Causal){target="_blank"}, MIT Press (2023).
 
 <!--
 Posting: copy the lecture PDF (Typst render) to notes/lecture-N.pdf and give its "notes" link the href. Lab Fridays: link "Assignment N" to assignments/AN.zip (assignment plus data).
@@ -31,22 +31,22 @@ body { padding-top: 0 !important; }
 </style>
 <p>Lecture notes will be posted as they are ready. The PDF placeholders below identify each lecture.</p><table class="sched">
 <tr class="week"><td colspan="3">Week 1: Introduction and experiments</td></tr>
-<tr><td class="day">Mon, Jan 4</td><td class="link">Lecture 1 [<a href="notes/lecture-1.pdf">PDF placeholder</a>]</td><td>Read: Huber, ch. 1, ch. 2, and section 3.1<br>Optional: Mixtape, <a href="https://mixtape.scunning.com/03-potential_outcomes_and_randomization" target="_blank">3.2 to 3.6</a></td></tr>
+<tr><td class="day">Mon, Jan 4</td><td class="link">Lecture 1 [<a href="notes/lecture-1.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Jan 8</td><td class="link">Assignment 1. Due: Jan 15</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 2: Regression for experiments</td></tr>
-<tr><td class="day">Mon, Jan 11</td><td class="link">Lecture 2 [<a href="notes/lecture-2.pdf">PDF placeholder</a>]</td><td>Read: Huber, sections 3.2, 3.4, and 3.6<br>Optional: Mixtape, <a href="https://mixtape.scunning.com/05-causal_cross_sectional_designs" target="_blank">5.9</a></td></tr>
+<tr><td class="day">Mon, Jan 11</td><td class="link">Lecture 2 [<a href="notes/lecture-2.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Jan 15</td><td class="link">Assignment 2. Due: Jan 29</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 3: Selection on observables</td></tr>
-<tr><td class="day">Mon, Jan 18</td><td class="link">Lecture 3 [<a href="notes/lecture-3.pdf">PDF placeholder</a>]</td><td>Read: Huber, sections 4.1, 4.2, and 4.5 to 4.7<br>Optional: Mixtape, <a href="https://mixtape.scunning.com/05-causal_cross_sectional_designs" target="_blank">5.1 to 5.3, 5.8, and 5.10</a></td></tr>
+<tr><td class="day">Mon, Jan 18</td><td class="link">Lecture 3 [<a href="notes/lecture-3.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Jan 22</td><td class="link">Midterm 1</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 4: Instrumental variables</td></tr>
-<tr><td class="day">Mon, Jan 25</td><td class="link">Lecture 4 [<a href="notes/lecture-4.pdf">PDF placeholder</a>]</td><td>Read: Huber, section 6.1<br>Optional: Huber, section 6.2. Mixtape, <a href="https://mixtape.scunning.com/07-instrumental_variables" target="_blank">7.2 to 7.5, 7.7, and 7.8</a></td></tr>
+<tr><td class="day">Mon, Jan 25</td><td class="link">Lecture 4 [<a href="notes/lecture-4.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Jan 29</td><td class="link">Assignment 3. Due: Feb 5</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 5: Difference-in-differences and event studies</td></tr>
-<tr><td class="day">Mon, Feb 1</td><td class="link">Lecture 5 [<a href="notes/lecture-5.pdf">PDF placeholder</a>]</td><td>Read: Huber, sections 7.1 and 7.3<br>Optional: Mixtape, <a href="https://mixtape.scunning.com/09-difference_in_differences" target="_blank">9.2 to 9.7</a> and <a href="https://mixtape.scunning.com/10-complex_diff_in_diff" target="_blank">10.8 to 10.9</a></td></tr>
+<tr><td class="day">Mon, Feb 1</td><td class="link">Lecture 5 [<a href="notes/lecture-5.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Feb 5</td><td class="link">Assignment 4. Due date will be announced Feb 8</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 6: Regression discontinuity</td></tr>
-<tr><td class="day">Mon, Feb 8</td><td class="link">Lecture 6 [<a href="notes/lecture-6.pdf">PDF placeholder</a>]</td><td>Read: Huber, section 9.1<br>Optional: Mixtape, <a href="https://mixtape.scunning.com/06-regression_discontinuity" target="_blank">6.1 to 6.4, 6.6, and 6.7</a></td></tr>
+<tr><td class="day">Mon, Feb 8</td><td class="link">Lecture 6 [<a href="notes/lecture-6.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Feb 12</td><td class="link">Midterm 2</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 7</td></tr>
 <tr><td class="day">Mon, Feb 15</td><td class="link">Family Day</td><td></td></tr>
