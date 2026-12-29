@@ -31,7 +31,7 @@ body { padding-top: 0 !important; }
 </style>
 <p>Lecture notes will be posted as they are ready. The PDF placeholders below identify each lecture.</p><table class="sched">
 <tr class="week"><td colspan="3">Week 1: Introduction and experiments</td></tr>
-<tr><td class="day">Mon, Jan 4</td><td class="link">Lecture 1 [<a href="notes/lecture-1.pdf">PDF placeholder</a>]</td><td>Read: Huber, ch. 1, ch. 2, and section 3.1</td></tr>
+<tr><td class="day">Mon, Jan 4</td><td class="link">Lecture 1 [<a href="notes/lecture-1.pdf">PDF placeholder</a>]</td><td></td></tr>
 <tr><td class="day">Fri, Jan 8</td><td class="link">Assignment 1. Due: Jan 15</td><td></td></tr>
 <tr class="week"><td colspan="3">Week 2: Regression for experiments</td></tr>
 <tr><td class="day">Mon, Jan 11</td><td class="link">Lecture 2 [<a href="notes/lecture-2.pdf">PDF placeholder</a>]</td><td></td></tr>
